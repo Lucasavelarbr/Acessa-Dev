@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./Gerador.css">
+    <title>Verificador de ALT | AcessaDev</title>
+</head>
+
+<body>
+    <header>
+    <a href="./index.html" class="logo">
+        <img src="./IMG/logo.png" alt="Logo do Acessa Dev">
+    </a>
+
+    <nav class="navbar" aria-label="Navegação principal">
+        <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Abrir menu hamburger">
+            <span class="bar" aria-hidden="true"></span>
+            <span class="bar" aria-hidden="true"></span>
+            <span class="bar" aria-hidden="true"></span>
+        </button>
+
+        <ul class="nav-list" id="nav-list">
+            <li><a href="./index.html">Início</a></li>
+            <li><a href="./Guias.html">Guias</a></li>
+            <li><a href="./ferramentas.html" aria-current="page">Ferramentas</a></li>
+            <li><a href="#">Sobre</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="hero" aria-labelledby="titulo">
+        <h1 id="titulo">Verificador de ALT</h1>
+
+        <p>
+            Envie uma imagem e receba orientações para criar um texto
+            alternativo mais acessível.
+        </p>
+    </section>
+
+    <section class="painel" aria-labelledby="analisar-titulo">
+        <h2 id="analisar-titulo">Analisar imagem</h2>
+
+        <p>
+            Envie uma imagem para verificar ou melhorar o texto alternativo
+            (ALT).
+        </p>
+
+        <div class="informacoes">
+            <h3>Informações importantes:</h3>
+
+            <div class="card">
+                <h4>1. Descreva a informação relevante</h4>
+                <p>Priorize o que a pessoa precisa compreender ao não visualizar a imagem.</p>
+            </div>
+
+            <div class="card">
+                <h4>2. Seja objetivo e específico</h4>
+                <p>Use somente os detalhes necessários para transmitir o propósito da imagem.</p>
+            </div>
+
+            <div class="card">
+                <h4>3. Considere o contexto</h4>
+                <p>A mesma imagem pode precisar de descrições diferentes dependendo de sua finalidade.</p>
+            </div>
+
+            <div class="card">
+                <h4>4. Evite redundâncias</h4>
+                <p>Não é necessário começar com “imagem de”, “foto de” ou “figura de” em todos os casos. <br><br>
+                    O leitor de tela pode já anunciar o elemento como imagem.</p>
+            </div>
+
+            <div class="card">
+                <h4>5. Não use nomes de arquivos como descrição</h4>
+                <p>Exemplo: IMG_20261017_001.jpg</p>
+            </div>
+
+            <div class="card">
+                <h4>6. Use ALT vazio em imagens decorativas</h4>
+                <p>Quando a imagem não acrescenta informação e é apenas decorativa, use alt="". 
+                    <br><br>Não é necessário descrevê-la.</p>
+            </div>
+        </div>
+
+        <form id="analise">
+            <div class="form-group">
+                <label for="image-upload" class="upload-area" id="upload-area">
+                    <span class="upload-icon" aria-hidden="true">
+                        <i class="bi bi-image"></i>
+                        <i class="bi bi-plus-circle-fill"></i>
+                    </span>
+
+                    <strong>Toque para enviar uma imagem</strong>
+                    <span>ou arraste e solte aqui</span>
+
+                    <small>
+                        PNG, JPG, JPEG ou WEBP<br>
+                        Máx. 5 MB
+                    </small>
+                </label>
+
+                <input id="image-upload" name="image" type="file" accept="image/png, image/jpeg, image/webp"
+                    class="visually-hidden" required>
+            </div>
+
+            <label for="image-upload" class="gallery-button">
+                <i class="bi bi-image" aria-hidden="true"></i>
+                Escolher da galeria
+            </label>
+
+            <figure id="image-preview-container" class="image-preview" hidden>
+                <img id="image-preview" src="" alt="">
+                <figcaption id="image-name"></figcaption>
+            </figure>
+
+            <fieldset class="image-type">
+                <legend>Tipo da imagem</legend>
+
+                <label>
+                    <input type="radio" name="image-type" value="informative" required>
+                    Informativa
+                </label>
+
+                <label>
+                    <input type="radio"  name="image-type" value="decorative">
+                    Decorativa
+                </label>
+
+                <label>
+                    <input type="radio" name="image-type" value="icon">
+                    Ícone ou botão
+                </label>
+
+                <label>
+                    <input type="radio" name="image-type" value="text">
+                    Contém texto
+                </label>
+            </fieldset>
+
+            <div class="form-group">
+                <label for="alt-text">ALT atual</label>
+
+                <textarea id="alt-text" name="alt-text" rows="5"
+                    placeholder="Descreva a imagem aqui...">
+                </textarea>
+
+                <p class="field-help">
+                    Para imagens decorativas, deixe o campo vazio.
+                </p>
+            </div>
+
+            <button id="submit" class="button" type="submit">
+                Avaliar texto alternativo
+            </button>
+        </form>
+        <p id="form-message" class="form-message" aria-live="polite"></p>
+    </section>
+
+    <section  id="results" class="painel-results" aria-labelledby="resultado-titulo" hidden>
+        <h2 id="resultado-titulo">Resultado da análise</h2>
+        <p id="result-status" class="result-status warning-status" role="status">
+            Status: Precisa melhorar
+        </p>
+
+        <ul
+            id="checklist-results"
+            class="checklist-results"
+            aria-label="Checklist da avaliação"
+        >
+            <li class="check-ok">
+                <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                O texto não está vazio
+            </li>
+
+            <li class="check-warning">
+                <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i>
+                Evite começar com “Imagem de”
+            </li>
+
+            <li class="check-warning">
+                <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i>
+                Descreva a informação importante da imagem
+            </li>
+
+            <li class="check-ok">
+                <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                O comprimento está adequado
+            </li>
+        </ul>
+
+        <aside class="recommendation">
+            <strong>Sugestão</strong>
+
+            <p id="recommendation-text">
+                “Pessoa utilizando notebook em uma mesa de trabalho.”
+            </p>
+
+        </aside>
+    </section>
+
+    <section class="works" aria-labelledby="como-funciona-titulo">
+        <h2 id="como-funciona-titulo">Como a verificação funciona?</h2>
+
+        <p>
+            A ferramenta avalia o ALT informado usando regras simples de
+            acessibilidade: verifica se o texto está vazio, muito longo,
+            genérico ou se parece com um nome de arquivo.
+        </p>
+    </section>
+</main>
+
+<footer class="footer">
+
+    <div class="footer-logo">
+        <img src="./IMG/logo-branco.png" alt="Acessa Dev">
+    </div>
+
+    <div class="footer-descricao">
+        <p>
+            Ferramentas, guias e componentes para ajudar
+            desenvolvedores a criarem experiências digitais
+            mais acessíveis.
+        </p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Links do rodapé">
+        <h3>Navegação</h3>
+        <ul>
+            <li><a href="./index.html">Início</a></li>
+            <li><a href="./ferramentas.html" aria-current="page">Ferramentas</a></li>
+            <li><a href="./Guias.html">Guias</a></li>
+            <li><a href="#">Componentes</a></li>
+            <li><a href="#">Sobre</a> </li>
+        </ul>
+    </nav>
+
+    <div class="footer-copy">
+        <p>© 2026 AcessaDev</p>
+    </div>
+</footer>
+
+<script src="./script.js"></script>
+<script src="Gerador.js"></script>
+
+</body>
+</html>

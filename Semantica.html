@@ -2,33 +2,28 @@
 <html lang="pt-BR">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
+    <!-- Ícones -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
+    
+    <!-- CSS -->
     <link rel="stylesheet" href="./Semantica.css">
-
     <title>HTML semântico | Acessa Dev</title>
 
 </head>
-
 <body>
-
     <header>
-
         <a href="./index.html" class="logo">
             <img src="./IMG/logo.png" alt="Logo do Acessa Dev">
         </a>
-
         <nav class="navbar" aria-label="Navegação principal">
-
             <button
                 class="menu-toggle"
                 id="menu-toggle"
@@ -39,110 +34,48 @@
                 <span class="bar" aria-hidden="true"></span>
                 <span class="bar" aria-hidden="true"></span>
                 <span class="bar" aria-hidden="true"></span>
-
             </button>
-
             <ul class="nav-list" id="nav-list">
-
-                <li>
-                    <a href="./index.html">
-                        Início
-                    </a>
-                </li>
-
-                <li>
-                    <a href="./Guias.html">
-                        Guias
-                    </a>
-                </li>
-
-                <li>
-                    <a href="./ferramentas.html">
-                        Ferramentas
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#sobre">
-                        Sobre
-                    </a>
-                </li>
-
+                <li><a href="./index.html">Início</a></li>
+                <li><a href="./Guias.html">Guias</a></li>
+                <li><a href="./ferramentas.html">Ferramentas</a></li>
+                <li><a href="#sobre">Sobre</a></li>
             </ul>
-
         </nav>
-
     </header>
 
-
     <main class="semantic-guide-page">
+            <article class="semantic-guide-content">
+                <div class="principal">
+                    <header class="semantic-guide-header">
+                        <h1>HTML semântico do básico ao avançado</h1>
+                        <p class="semantic-guide-introduction">
+                            Descubra como estruturar páginas acessíveis utilizando HTML5 semântico.
+                        </p>
+                    </header>
 
-        <article class="semantic-guide-content">
+                    <aside class="semantic-guide-summary" aria-labelledby="semantic-summary-title">
+                        <h2 id="semantic-summary-title">
+                            Nesta página você vai ver:
+                        </h2>
+                        <ul>
+                            <li>O que é HTML semântico</li>
+                            <li>Por que ele é importante</li>
+                            <li>Estrutura semântica de uma página</li>
+                            <li>Títulos e hierarquia</li>
+                            <li>Links e botões</li>
+                            <li>Formulários acessíveis</li>
+                            <li>Exemplos práticos</li>
+                        </ul>
+                    </aside>
+                </div>        
 
-            <header class="semantic-guide-header">
-
-                <h1>
-                    HTML semântico do básico ao avançado
-                </h1>
-
-                <p class="semantic-guide-introduction">
-                    Descubra como estruturar páginas acessíveis utilizando HTML5 semântico.
-                </p>
-
-            </header>
-
-
-            <aside class="semantic-guide-summary" aria-labelledby="semantic-summary-title">
-
-                <h2 id="semantic-summary-title">
-                    Nesta página você vai ver:
-                </h2>
-
-                <ul>
-
-                    <li>
-                        O que é HTML semântico
-                    </li>
-
-                    <li>
-                        Por que ele é importante
-                    </li>
-
-                    <li>
-                        Estrutura semântica de uma página
-                    </li>
-
-                    <li>
-                        Títulos e hierarquia
-                    </li>
-
-                    <li>
-                        Links e botões
-                    </li>
-
-                    <li>
-                        Formulários acessíveis
-                    </li>
-
-                    <li>
-                        Exemplos práticos
-                    </li>
-
-                </ul>
-
-            </aside>
-
-
-            <section class="semantic-guide-section" aria-labelledby="semantic-o-que-e">
-
+        <section class="semantic-guide-section" aria-labelledby="semantic-o-que-e">  
                 <div class="semantic-guide-section-heading">
-
                     <h2 id="semantic-o-que-e">
                         O que é HTML semântico?
                     </h2>
-
                 </div>
-
                 <p>
                     HTML semântico é a utilização dos elementos HTML de acordo com o significado e a função que eles possuem na página.
                 </p>
@@ -150,30 +83,19 @@
                 <p>
                     Em vez de utilizar elementos genéricos para tudo, utilizamos elementos que descrevem claramente a função daquele conteúdo.
                 </p>
-
             </section>
-
-
             <section class="semantic-guide-section" aria-labelledby="semantic-importancia">
-
                 <div class="semantic-guide-section-heading">
-
                     <h2 id="semantic-importancia">
                         Por que o HTML semântico é importante?
                     </h2>
-
                 </div>
-
                 <p>
                     Uma estrutura HTML bem definida facilita a navegação, melhora a compreensão do conteúdo e contribui para uma experiência mais acessível.
                 </p>
-
                 <div class="semantic-guide-benefits">
-
                     <article class="semantic-guide-benefit-card">
-
                         <i class="bi bi-universal-access" aria-hidden="true"></i>
-
                         <h3>
                             Acessibilidade
                         </h3>

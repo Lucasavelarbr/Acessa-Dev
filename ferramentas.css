@@ -396,7 +396,6 @@ h1 span{
 
 .footer-copy {
     padding-top: 20px;
-    border-top: 1px solid rgba(255, 255, 255, 0.25);
     text-align: center;
 }
 
@@ -551,13 +550,12 @@ h1 span{
     }
 
     .secao-principal h1 {
-        font-size: 4rem;
+        font-size: 3rem;
         margin: -50px auto 50px;
     }
 
     .secao-principal p {
-        font-size: 2rem;
-        max-width: 800px;
+        font-size: 1.8rem;
     }
 
     .tools {
@@ -565,7 +563,7 @@ h1 span{
     }
 
     .container h2{
-        font-size: 3rem;
+        font-size: 2rem;
     }
 
     .tools-grid {
@@ -615,7 +613,42 @@ h1 span{
     }
 
     .footer {
-        padding: 60px 50px 30px;
+        padding: 3rem 4rem;
+        margin-top: 6rem;
+    }
+    .footer-logo img {
+        width: 30%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .footer-descricao {
+        margin: 0 auto 2rem;
+    }
+
+    .footer-descricao p {
+        margin: 0 auto 5rem;
+        max-width: 100%;
+        font-size: 1.5rem;
+        line-height: 1.6;
+        text-align: center;
+    }
+
+    .footer-nav h3 {
+        margin: 2rem auto;
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .footer-nav a {
+        font-size: 1.8rem;
+    }
+
+
+    .footer-copy p{
+        margin-top: 2rem;
+        font-size: 1.5rem;
     }
 }
 

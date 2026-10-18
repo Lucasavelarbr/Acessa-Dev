@@ -699,13 +699,13 @@ body{
     }
 
     .contrast-score strong {
-        font-size: 3.5rem;
+        font-size: 4rem;
     }
 
     .level-badge {
         min-height: 38px;
         padding: .4rem 1rem;
-        font-size: 1.8rem;
+        font-size: 2%;
     }
 
     .contrast-result h3 {
@@ -737,6 +737,7 @@ body{
     .status {
         min-width: 50px;
         min-height: 50px;
+        font-size: 2rem;
     }
 
 
@@ -749,8 +750,12 @@ body{
     }
 
     .technical-content {
-        font-size: 1.1rem;
+        font-size: 1.5rem;
         line-height: 1.7;
+    }
+
+    summary{
+        font-size: 1.5rem;
     }
 
 
@@ -769,7 +774,7 @@ body{
     }
 
      /* footer */
-  .footer-logo img {
+    .footer-logo img {
         width: 30%;
         height: auto;
         display: block;
@@ -902,11 +907,11 @@ body{
         line-height: 1.15;
     }
 
-    .container > p {
+    .container p {
         grid-column: 1 / -1;
-        max-width: 62rem;
+        width: 35rem;
         margin: -1rem auto 3rem;
-        font-size: 1.3rem;
+        font-size: 1.5rem;
         line-height: 1.75;
     }
 
@@ -927,7 +932,7 @@ body{
 
     .contrast-colors h2 {
         margin: .25rem 0 2rem;
-        font-size: 1.5rem;
+        font-size: 1.8rem;
     }
 
 
@@ -945,8 +950,8 @@ body{
     }
 
     .contrast-preview h2 {
-        margin: .25rem 0 1.5rem;
-        font-size: 1.5rem;
+        margin: 0 0 1.5rem;
+        font-size: 1.8rem;
     }
 
     .preview-box {
@@ -955,13 +960,13 @@ body{
     }
 
     .preview-box h3 {
-        font-size: 1.5rem;
+        font-size: 1.8rem;
     }
 
     .preview-box p {
-        max-width: 85%;
-        font-size: 1rem;
+        font-size: 1.3rem;
         line-height: 1.7;
+        margin-top: 10px;
     }
 
 
@@ -1021,7 +1026,7 @@ body{
         grid-row: 4;
         width: 70px;
         min-height: 50px;
-        margin: -18rem auto 0;
+        margin: -23rem auto 0;
         font-size: 2.2rem;
     }
 
@@ -1033,7 +1038,7 @@ body{
     .contrast-result {
         grid-column: 1 / -1;
         grid-row: 5;
-        width: 50%;
+        width: 100%;
         margin: -5rem auto 0;
         padding: 2rem;
         border-radius: 14px;
@@ -1041,7 +1046,7 @@ body{
 
     .contrast-result h2 {
         margin: .25rem 0 1.5rem;
-        font-size: 1.45rem;
+        font-size: 2rem;
     }
 
     .contrast-score {
@@ -1050,44 +1055,39 @@ body{
     }
 
     .contrast-score strong {
-        font-size: 3.5rem;
+        font-size: 4rem;
     }
 
     .level-badge {
         min-height: 38px;
         padding: .4rem 1rem;
-        font-size: .9rem;
+        font-size: 1.5rem;
     }
 
     .contrast-result h3 {
         margin: .75rem 0 .5rem;
-        font-size: 1.7rem;
+        font-size: 2rem;
     }
 
     .contrast-result > p {
         margin-bottom: 1.5rem;
-
-        font-size: 1rem;
+        font-size: 1.5rem;
         line-height: 1.7;
     }
-
 
     /* =====================================================
        WCAG
        ===================================================== */
-
     .wcag-row {
         min-height: 62px;
         padding: .8rem;
-
         gap: 2rem;
-
-        font-size: 1rem;
+        font-size: 1.5rem;
     }
 
     .wcag-row small {
         margin-top: .35rem;
-        font-size: .85rem;
+        font-size: 1rem;
     }
 
     .wcag-status {
@@ -1101,9 +1101,8 @@ body{
     }
 
     .status.passed {
-        font-size: 1rem;
+        font-size: 2rem;
     }
-
 
     /* =====================================================
        DETALHES TÉCNICOS
@@ -1115,8 +1114,12 @@ body{
 
     .technical-content {
         padding-top: 1rem;
-        font-size: .95rem;
+        font-size: 1.5rem;
         line-height: 1.7;
+    }
+
+    summary{
+        font-size: 1.5rem;
     }
 
     /* ==============================

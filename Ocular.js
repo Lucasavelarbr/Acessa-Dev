@@ -85,18 +85,15 @@ simulation.addEventListener("error", () => {
 });
 
 condition.addEventListener("change", updateDescription);
-
 $("#apply-simulation").addEventListener("click", applySimulation);
 
 $("#menu-toggle").addEventListener("click", (event) => {
   const open =
     event.currentTarget.getAttribute("aria-expanded") === "true";
-
-  event.currentTarget.setAttribute("aria-expanded", String(!open));
-
-  $("#nav-list").classList.toggle("is-open", !open);
-
-  event.currentTarget.querySelector(".visually-hidden").textContent =
+    event.currentTarget.setAttribute("aria-expanded", String(!open));
+    $("#nav-list").classList.toggle("is-open", !open);
+    
+    event.currentTarget.querySelector(".visually-hidden").textContent =
     open ? "Abrir menu" : "Fechar menu";
 });
 

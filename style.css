@@ -186,6 +186,7 @@ h1 span{
 .img-decorativa img{
     width: 100%;
     height: auto;
+    display: none;
 }
 
 .acessibilidade{
@@ -321,6 +322,7 @@ h1 span{
     line-height: 1.3;
     margin-bottom: 3rem;
     margin-left: 20px;
+    color: var(--botoes);
 }
 
 .passos-lista{
@@ -500,7 +502,7 @@ h1 span{
 
     .secao-principal h1 {
         font-size: 2rem;
-        max-width: 90%;
+        max-width: 80%;
         margin: 150px auto 20px;
         text-align: center;
     }
@@ -513,10 +515,7 @@ h1 span{
     }
 
     .img-decorativa img{
-        width: 60%;
-        height: auto;
-        margin: 0 auto;
-        display: block;
+        display: none;
     }
 
     .botao-comecar{
@@ -654,6 +653,9 @@ h1 span{
     /* Passo a Passo */
     .passos{
         padding: 3rem 1rem;
+        width: 80%;
+        display: block;
+        margin: 0 auto;
     }
 
     .passos h2{
@@ -775,7 +777,7 @@ h1 span{
     }
 
     .logo img {
-        width: 15%;
+        width: 12%;
     }
 
     .menu-toggle {
@@ -807,33 +809,58 @@ h1 span{
 
     .nav-list a {
         padding: 8px;
-        font-size: 1.5rem;
+        font-size: 1.3rem;
     }
 
     main {
-        padding-top: 130px;
+        padding-top: 8.5rem;
     }
 
-        .secao-principal {
+    .secao-principal {
         padding: 0 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 90%;
+        margin: 5rem auto;
+    }
+
+    .principal{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
     }
 
     .secao-principal h1 {
-        font-size: 4rem;
-        margin: -150px auto 20px;
+        font-size: 2.5rem;
+        text-align: left;
+        margin-top: -10rem;
+
+    }
+
+    .img-decorativa img{
+        width: 100%;
+        margin-top: -10rem;
+        display: block;
+    }
+
+    .botao-comecar{
+        margin: 0 auto;
+        height: 60px;
+        width: 60%;
+        font-size: 1.5rem;
     }
 
     .secao-principal p {
-        font-size: 2rem;
-        text-align: center;
-        margin: 0 auto 50px;
+        font-size: 1.8rem;
+        text-align: left;
     }
 
     .acessibilidade h2{
         font-size: 3rem;
         margin-bottom: 3rem;
         color: var(--botoes);
-        margin-top: 5rem;
+        margin-top: 3rem;
     }
 
     .acessibilidade p{
@@ -885,18 +912,19 @@ h1 span{
     }
 
     .recursos h2{
-        font-size: 3rem;
+        font-size: 2.5rem;
         text-align: center;
         max-width: 80%;
         margin: 0 auto;
+        color: var(--botoes);
     }
 
     .recursos-lista{
         display: flex;
-        flex-direction: row;
+        flex-direction: column;
         gap: 2rem;
-        max-width: 90%;
-        margin: 0 auto 50px;
+        max-width: 50%;
+        margin: 5rem auto 50px;
     }
 
     .recursos-lista a:hover{
@@ -931,13 +959,6 @@ h1 span{
         border-radius:16px;
     }
 
-    .decoração img{
-        width: 70%;
-        height: auto;
-        display: block;
-        margin: 0 auto 50px;
-    }
-
     /* Passo a Passo */
     .passos{
         padding: 3rem 1rem;
@@ -947,7 +968,7 @@ h1 span{
         font-size: 3rem;
         text-align: center;
         max-width: 80%;
-        margin: 30px auto;
+        margin: 10px auto;
     }
 
     .passos-lista{
@@ -980,7 +1001,7 @@ h1 span{
 
     /* Área de diferencial */
     .diferencial-card{
-        max-width: 80%;
+        max-width: 50%;
     }
 
     .diferencial-card h2{
@@ -1000,13 +1021,9 @@ h1 span{
 
     .botao-diferencial{
         height: 50px;
-        width: 40%;
+        width: 100%;
         font-size: 1.8rem;
-        padding: 2rem;
-        text-align: center;
-        font-weight: bold;
-        border-radius: 10px;
-        cursor: pointer;
+
     }
 
     .botao-diferencial:focus-visible{
