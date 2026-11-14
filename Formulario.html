@@ -38,7 +38,7 @@
         <article class="form-content">
             <div class="principal">
                 <header class="article-header">
-                    <h1>Formulários acessíveis</h1>
+                    <h1><span>Formulários</span> acessíveis</h1>
                     <p class="article-introduction">
                         Aprenda a construir formulários intuitivos, acessíveis e compatíveis com leitores de tela.
                     </p>
@@ -60,7 +60,6 @@
             <section class="article-section" aria-labelledby="labels">
                 <div class="section-heading">
                     <div class="section-icon" aria-hidden="true">
-                        <i class="bi bi-tag"></i>
                     </div>
 
                     <h2 id="labels">Use labels corretamente</h2>
@@ -81,7 +80,6 @@
             <section class="article-section" aria-labelledby="required">
                 <div class="section-heading">
                     <div class="section-icon" aria-hidden="true">
-                        <i class="bi bi-asterisk"></i>
                     </div>
 
                     <h2 id="required">Indique campos obrigatórios</h2>
@@ -101,7 +99,6 @@
             <section class="article-section" aria-labelledby="errors">
                 <div class="section-heading">
                     <div class="section-icon" aria-hidden="true">
-                        <i class="bi bi-exclamation-circle"></i>
                     </div>
 
                     <h2 id="errors">Mensagens de erro</h2>
@@ -123,7 +120,6 @@
             <section class="article-section" aria-labelledby="keyboard">
                 <div class="section-heading">
                     <div class="section-icon" aria-hidden="true">
-                        <i class="bi bi-keyboard"></i>
                     </div>
 
                     <h2 id="keyboard">Pense na navegação por teclado</h2>
@@ -134,8 +130,6 @@
             </section>
 
             <aside class="article-highlight">
-                <i class="bi bi-lightbulb" aria-hidden="true"></i>
-
                 <div>
                     <strong>Pense assim</strong>
                     <p>Se uma pessoa consegue preencher seu formulário utilizando apenas o teclado e um leitor de tela, você está no caminho certo.</p>
@@ -144,31 +138,56 @@
         </article>
     </main>
 
-    <footer class="footer" id="sobre">
-        <div class="footer-logo">
-            <img src="./IMG/logo-branco.png" alt="Acessa Dev">
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- LOGO E DESCRIÇÃO -->
+        <div class="footer-identidade">
+            <a href="./index.html" class="footer-logo">
+                <img src="./IMG/logo.png"
+                     alt="AcessaDev - Acessibilidade na prática">
+            </a>
+
+            <p>
+                Ferramentas, guias e componentes para ajudar
+                desenvolvedores a criarem experiências digitais
+                mais acessíveis.
+            </p>
         </div>
 
-        <div class="footer-descricao">
-            <p>Ferramentas, guias e componentes para ajudar desenvolvedores a criarem experiências digitais mais acessíveis.</p>
-        </div>
-
-        <nav class="footer-nav" aria-label="Links do rodapé">
-            <h3>Navegação</h3>
-
+        <!-- NAVEGAÇÃO -->
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+            <h2>Navegação</h2>
             <ul>
                 <li><a href="./index.html">Início</a></li>
                 <li><a href="./ferramentas.html">Ferramentas</a></li>
                 <li><a href="./Guias.html">Guias</a></li>
-                <li><a href="#componentes">Componentes</a></li>
-                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="./componentes.html">Componentes</a></li>
+                <li><a href="./sobre.html">Sobre</a></li>
             </ul>
         </nav>
 
-        <div class="footer-copy">
-            <p>© 2026 Acessa Dev.</p>
+        <!-- MENSAGEM -->
+        <div class="footer-mensagem">
+            <h2>Acessibilidade na prática.</h2>
+            <p>
+                Desenvolvendo uma web mais inclusiva
+                para todas as pessoas.
+            </p>
         </div>
-    </footer>
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            © 2026 AcessaDev. Todos os direitos reservados.
+        </p>
+
+        <span>
+            Feito para uma web sem barreiras.
+        </span>
+    </div>
+</footer>
 
     <script src="./script.js"></script>
 </body>

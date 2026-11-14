@@ -4,11 +4,13 @@
     --botoes: #4920B4;
     --texto: #000;
     --text-secundário: #2f2e2e00;
-     --roxo-claro: #f4f0ff;
+    --roxo-claro: #f4f0ff;
     --roxo-destaque: #dfd7f7;
+    --menu: #001028;
+    --detalhes: #00bfff;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900;1000&display=swap');
 
 * {
     margin: 0;
@@ -23,7 +25,7 @@ html {
 
 body{
     background-color: var(--background);
-    font-family: "Inter", sans-serif;
+    font-family: 'Nunito Sans', sans-serif;
 }
 
 .logo img{
@@ -36,6 +38,7 @@ body{
     z-index: 5;
 }
 
+/* MENU */
 .navbar{
     display: flex;
     align-items: center;
@@ -46,7 +49,7 @@ body{
     width: 100%;
     height: 100px;
     z-index: 4;
-    background-color: var(--background)
+    background-color: #001028;
 }
 
 .menu-toggle{
@@ -75,7 +78,7 @@ body{
 }
 
 .menu-toggle:focus-visible{
-    outline:3px solid #5B2EFF;
+    outline:3px solid var(--detalhes);
     outline-offset:6px;
     border-radius:16px;
 }
@@ -88,9 +91,10 @@ body{
     transition: all .5s ease-in-out;
     transform-origin: center;
     display: block;
-    background-color: var(--botoes);
+    background-color: #00B6F0;
 }
 
+/* ANIMAÇÃO DO HAMBURGER */
 .menu-toggle.active .bar:nth-child(1){
     transform: translateY(9px) rotate(45deg);
 }
@@ -101,6 +105,7 @@ body{
     transform: translateY(-11px) rotate(-45deg);
 }
 
+/* LISTA DO MENU */
 .nav-list{
     position: absolute;
     top: 0;
@@ -108,7 +113,7 @@ body{
     width: 45%;
     height: 70dvh;
     list-style-type: none;
-    background-color: var(--background);
+    background-color: var(--menu);
     transform: translateX(100%);
     transition: transform 1s ease-in-out;
     z-index: 1;
@@ -128,77 +133,120 @@ body{
 .nav-list a{
     text-decoration: none;
     font-size: 1.3rem;
+    color: var(--detalhes);
 }
 
 .nav-list a:focus-visible{
-     outline:3px solid #5B2EFF;
+     outline:3px solid var(--detalhes);
     outline-offset:6px;
     border-radius:16px;
 }
 
+/* SEÇÃO PRINCIPAL */
 .secao-principal {
-    margin-top: 8rem;
+    margin-top: 6rem;
     padding: 0 2rem;
+    background-image: url(./IMG/header.jpg);
+    display: flex;
+    align-items: flex-start;
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: auto 100%;
+}
+
+.principal{
+    width: 80%;
+
+}
+
+/* SUBTÍTULO */
+.span{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 2rem;
+    font-size: .80rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--background);
+}
+
+.linha-azul {
+    width: 45px;
+    height: 3px;
+    border-radius: 5px;
+    background-color: var(--detalhes);
 }
 
 h1{
-    font-size: 2rem;
-    line-height: 1.3;
-    margin-bottom: 1rem;
+    font-size: 1.8rem;
+    line-height: 1.05;
+    margin-bottom: 1.1rem;
+    margin-top: .5rem;
+    color: var(--background);
+    font-weight: 700;
 }
 
 h1 span{
-    color: var(--botoes);
+    color: var(--detalhes);
 }
 
+/* DESCRIÇÃO */
 .secao-principal p{
-    font-size: 1.2rem;
-    color: #3c3c3c;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    color: var(--background);
     margin-bottom: 2rem;
-    font-weight: 300;
+    font-weight: 400;
 }
 
-.botao-comecar{
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 1rem 2rem;
-    gap: .5rem;
+.botao-principal{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    color: var(--background);
     margin: 0 auto;
-    background-color: #4920B4;
-    height: 60px;
-    width: 90%;
+}
+
+.botao-explorar, .botao-youtube{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 15px;
     border-radius: 10px;
     text-decoration: none;
-    margin-left: 15px;
     color: var(--background);
-    font-size: 1.5rem;
-    font-weight: 500;
-    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 700;
 }
 
-.botao-comecar:focus-visible{
-    outline:3px solid #5B2EFF;
-    outline-offset:6px;
-    border-radius:16px;
+.botao-explorar{
+    background: linear-gradient(110deg, #0b9ee7,  #0152bb);
 }
 
-.img-decorativa img{
-    width: 100%;
-    height: auto;
-    display: none;
+.botao-youtube{
+    background-color: transparent;
+    border: 2px solid var(--background);
+    margin-bottom: 2rem;
 }
 
+/* ÁREA DE ACESSIBILIDADE */
 .acessibilidade{
-    padding: 3rem 1.5rem;
+    padding: 1rem 1.5rem;
 }
 
 .acessibilidade h2{
-    font-size: 1.8rem;
+    font-size: 1.2rem;
     text-align: center;
     margin-bottom: 2rem;
-    color: var(--botoes);
+    color: var(--menu);
     margin-top: 2rem;
+    font-weight: 800;
+}
+
+.acessibilidade h2 span{
+    color: #0063e5;
 }
 
 .acessibilidade p{
@@ -207,8 +255,8 @@ h1 span{
 }
 
 .container-acessibilidade{
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
 }
 
@@ -217,275 +265,449 @@ h1 span{
     gap: 1.5rem;
 }
 
-.acessibilidade-icone{
-    width: 70px;
-    height: 70px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.acessibilidade-icone i{
-    font-size: 2rem;
-    color: #4920B4;
-    font-weight: bold;
-}
-
 .acessibilidade-conteudo h3{
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     margin-bottom: .5rem;
-    color: var(--botoes);
+    color: var(--menu);
+    font-weight: 1000;
 }
 
-.recursos{
-    padding: 3rem 1rem;
-}
-
-.tag{
-    display: inline-block;
-    margin-bottom: 1rem;
-    padding: .45rem .9rem;
-    background-color: #f1edfa;
-    color: #5B2EFF;
+.acessibilidade-conteudo p{
     font-size: 1rem;
-    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* YOUTUBE */
+.youtube-card{
+    width: 90%;
+    padding: 25px 20px;
+    display: flex;
+    align-items: stretch;
+    gap: 1rem;
+    background: linear-gradient(90deg,#f3f6fb, #b3d7fa);
     border-radius: 10px;
-    margin-left: 10px;
+    margin: 2rem auto;
+    box-shadow: 0 0 20px -11px var(--texto);
 }
 
-.recursos h2{
-    font-size: 2rem;
-    line-height: 1.3;
-    color: var(--texto);
-    margin-bottom: 3rem;
-    margin-left: 20px;
+/* INDICADOR AZUL LATERAL */
+.youtube-indicator{
+    width: 6px;
+    background-color: #007BFF;
+    border-radius: 10px;
 }
 
-.recursos-lista{
+/* ETIQUETA */
+.youtube-label{
+    color: #007BFF;
+    font-size: .70rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* CONTEÚDO */
+.youtube-content{
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    align-items: flex-start;
+    width: 100%;
+}
+
+/* TÍTULO */
+.youtube-content h2{
+    color: var(--menu);
+    font-weight: 800;
+    margin: 8px 0;
+}
+
+.youtube-content p{
+    color: var(--menu);
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.youtube-button{
+    width: 90%;
+    text-decoration: none;
+    color: var(--background);
+    background: linear-gradient(180deg, #ff0000,#901919);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px -11px var(--texto);
+    font-size: 1rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+/* RECURSOS */
+.recursos{
+    padding: 20px 20px;
+}
+
+.recursos-header{
+    margin: 20px;
+}
+
+.recursos-header h2{
+    color: var(--menu);
+    font-size: 1.2rem;
+    font-weight: 900;
+    text-align: center;
+    letter-spacing: -.5px;
+    margin-bottom: 20px;
+}
+
+.recursos-header h2 span{
+    color: #007BFF;
+}
+
+.recursos p{
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+/* CONTAINER DOS CARDS */
+.recursos-container{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
 }
 
 .recurso-card{
     display: flex;
-    align-items: center;
-    gap: 2rem;
-    padding: 1.2rem 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    background: linear-gradient(90deg, #f3f6fb, #c6def6);
+    border-radius: 10px;
+    box-shadow: 0 0 20px -11px var(--texto);
     text-decoration: none;
-    color: #000;
-    cursor: pointer;
-    box-shadow: 0 0 10px -6px black;
 }
 
-.recurso-icone i{
-    font-size: 2rem;
-    color: var(--botoes);
-    font-weight: bold;
+/* TOPO DO CARD */
+.recurso-topo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
 }
 
-.recurso-conteudo h3{
-    margin-bottom: .45rem;
-    font-size: 1.3rem;
-    color: #000;
+.recurso-card h3{
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--menu);
 }
 
-.recurso-conteudo p{
+.recurso-card p{
+    color: var(--menu);
     font-size: 1rem;
-    line-height: 1.5;
+    font-weight: 500;
+    margin-bottom: 20px;
 }
 
-.seta{
-    color: var(--botoes);
-    font-size: 1.5rem;
+/* LINK */
+.recurso-link{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #007BFF;
+    font-weight: 1000;
 }
 
-.recurso-card:focus-visible{
-    outline:3px solid #5B2EFF;
-    outline-offset:6px;
-    border-radius:16px;
+
+/* SEÇÃO PRINCIPAL */
+.passo-a-passo {
+    padding: 35px 18px;
+    background-color: #FFFFFF;
 }
 
-.decoração img{
+/* CARD DOS PASSOS */
+.passos-card {
+    padding: 20px;
+    background-color: #EAF3FF;
+    border: 1px solid #DCEBFC;
+    border-radius: 18px;
+    box-shadow: 0 0 20px -11px var(--texto);
+}
+
+/* TÍTULO */
+.passos-card h2 {
+    color: #001028;
+    font-size: 1.65rem;
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -0.6px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.passos-card h2 span {
+    color: #007BFF;
+}
+
+/* LISTA */
+.lista-passos {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CADA PASSO */
+.passo-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 2px solid #C5DDF8;
+}
+
+.passo-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* NUMERAÇÃO */
+.passo-numero {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #007BFF;
+    color: #FFFFFF;
+    border-radius: 50%;
+    font-size: 1rem;
+    font-weight: 900;
+}
+
+/* CONTEÚDO */
+.passo-conteudo {
+    flex: 1;
+    min-width: 0;
+}
+
+.passo-conteudo h3 {
+    color: #001028;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 2px;
+}
+
+.passo-conteudo p {
+    color: #263D60;
+    font-size: .9rem;
+    font-weight: 400;
+    line-height: 1.35;
+    margin: 0;
+}
+
+
+/* TABLET E DESKTOP */
+
+@media (min-width: 768px) {
+
+    .passo-a-passo {
+        padding: 55px 6%;
+    }
+
+    .passos-card {
+        padding: 30px;
+    }
+
+    .passos-card h2 {
+        font-size: 2rem;
+    }
+
+    .passo-item {
+        gap: 18px;
+        padding: 12px 0;
+    }
+
+    .passo-numero {
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+    }
+
+    .passo-conteudo h3 {
+        font-size: 1.15rem;
+    }
+
+    .passo-conteudo p {
+        font-size: 1rem;
+    }
+
+    .alinhamento {
+        margin-top: 30px;
+    }
+
+    .alinhamento > h2 {
+        font-size: 1.4rem;
+    }
+
+    .alinhamento-grid {
+        gap: 18px;
+    }
+
+    .alinhamento-card {
+        padding: 18px;
+    }
+
+    .alinhamento-card h3 {
+        font-size: .95rem;
+    }
+
+    .alinhamento-card p {
+        font-size: .85rem;
+    }
+
+}
+
+/* MOVIMENTO REDUZIDO */
+@media (prefers-reduced-motion: reduce) {
+
+    .passo-a-passo *,
+    .passo-a-passo *::before,
+    .passo-a-passo *::after {
+        transition: none !important;
+    }
+
+}
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    background-color: #001028;
+    color: #FFFFFF;
+    padding: 35px 22px 0;
+    border-top: 3px solid #007BFF;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* IDENTIDADE */
+
+.footer-logo {
+    display: inline-block;
+    width: 170px;
+    margin-bottom: 15px;
+}
+
+.footer-logo img {
+    display: block;
     width: 100%;
     height: auto;
 }
 
-/* Passo a Passo */
-
-.passos{
-    padding: 3rem 1rem;
+.footer-identidade p {
+    max-width: 420px;
+    color: #C4D5EA;
+    font-size: 1rem;
+    line-height: 1.6;
 }
 
-.passos h2{
-    font-size: 2rem;
-    line-height: 1.3;
-    margin-bottom: 3rem;
-    margin-left: 20px;
-    color: var(--botoes);
+/* NAVEGAÇÃO */
+.footer-nav h2 {
+    color: #FFFFFF;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 900;
+    margin-bottom: 18px;
 }
 
-.passos-lista{
+.footer-nav ul {
+    list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 2rem;
+    gap: 14px;
 }
 
-.passo{
-    display: flex;
-    gap: 1.5rem;
-    align-items: flex-start;
-    border-bottom: 2px dotted var(--botoes);
-    padding: 1.5rem;
-}
-
-.passs-icone{
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.numero{
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: flex-end;
-    color: var(--botoes);
-    padding: 1rem;
-    border-radius: 50%;
-    font-size: 1.5rem;
-    font-weight: bold;
-    margin-top: 20px;
-}
-
-.passo-conteudo{
-    padding-top: .5rem;
-}
-
-.passo-conteudo h3{
-    margin: 1rem 0 .5rem;
-    font-size: 1.4rem;
-}
-
-.passo-conteudo p{
-    font-size: 1.1rem;
-    line-height: 1.1;
-    color: #000;
-}
-
-/* Área de diferencial */
-
-.diferencial-card{
-   display: flex;
-   flex-direction: column;
-   align-items: center;
-   gap: 2rem;
-   padding: 3rem;
-   background-color: #290996;
-   color: var(--background);
-   text-align: center;
-   border-radius: 20px;
-   box-shadow: 0 0 20px -11px black;
-   max-width: 90%;
-   margin: 30px auto;
-}
-
-.diferencial-card p{
-    font-size: 1.1;
-    font-weight: 300;
-}
-
-
-.img-diferencial img{
-    width: 100%;
-    margin: 0 auto;
-    display: block;
-}
-
-.botao-diferencial{
-    background-color: var(--background);
-    color: var(--botoes);
-    height: 50px;
-    width: 120%;
+.footer-nav a {
+    display: inline-block;
+    color: #D6E5F8;
+    font-size: 1rem;
+    font-weight: 600;
     text-decoration: none;
+    transition: color .3s ease;
+}
+
+.footer-nav a:hover {
+    color: #00B6F0;
+}
+
+.footer-nav a:focus-visible {
+    outline: 3px solid #00B6F0;
+    outline-offset: 5px;
+    border-radius: 3px;
+}
+
+/* MENSAGEM */
+.footer-mensagem {
+    border-left: 3px solid #007BFF;
+    padding-left: 15px;
+}
+
+.footer-mensagem h2 {
+    color: #FFFFFF;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 900;
+
+    margin-bottom: 7px;
+}
+
+.footer-mensagem p {
+    color: #AFC5E2;
+    font-size: .95rem;
+    line-height: 1.5;
+}
+
+/* COPYRIGHT */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding: 22px 0;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    padding: 1rem;
-    font-size: 1.2rem;
+    gap: 10px;
+    border-top: 1px solid #24466F;
     text-align: center;
-    font-weight: bold;
-    border-radius: 10px;
-    cursor: pointer;
 }
 
-.botao-diferencial:focus-visible{
-    outline:3px solid #fff;
-    outline-offset:6px;
-    border-radius:16px;
+.footer-bottom p {
+    color: #D6E5F8;
+    font-size: .85rem;
+    line-height: 1.5;
 }
 
-/* FOOTER */
-
-.footer{
-    background-color: #290996;
-    color: #fff;
-    padding: 2rem 1.6rem;
-    border-radius: 24px 24px 0 0;
-    margin-top: 5rem;
-}
-
-.footer-logo img{
-    width: 60%;
-    margin-left: .3rem;
-}
-
-.footer-descricao p{
-    font-size: 1.2rem;
-    margin-left: 2rem;
-    line-height: 1.7;
-    margin-top: -30px;
-    margin-bottom: 30px;
-}
-
-.footer-nav{
-    margin-bottom: 3rem;
-}
-
-.footer-nav h3{
-    margin-bottom: 1rem;
-    font-size: 1.8rem;
+.footer-bottom span {
+    color: #00B6F0;
+    font-size: .8rem;
     font-weight: 700;
-    margin-left: 2rem;
 }
 
-.footer-nav ul{
-    list-style-type: none;
-}
 
-.footer-nav li{
-    margin-bottom: .9rem;
-    margin-left: 2rem;
-}
+/* =========================
+   REDUÇÃO DE MOVIMENTO
+========================= */
 
-.footer-nav a{
-    font-size: 1.3rem;
-    color: var(--background);
-    text-decoration: none;
-    cursor: pointer;
-}
+@media (prefers-reduced-motion: reduce) {
 
-.footer-nav a:focus-visible{
-    outline: 2px solid #FFFFFF;
-    outline-offset: 4px;
-    border-radius: 4px;
-}
+    .footer * {
+        transition: none !important;
+    }
 
-.footer-copy{
-    text-align: center;
-    font-size: 1.3rem;
-    margin-bottom: 20px;
 }
 
 

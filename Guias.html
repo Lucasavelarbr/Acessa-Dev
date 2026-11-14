@@ -53,30 +53,35 @@
 <main>
     <section class="secao-principal" aria-labelledby="titulo-principal">
         <div class="princpal">
+            <div class="span">
+                <span>GUIAS</span>
+                <span class="linha-azul" aria-hidden="true"></span>
+            </div>
+
             <h1 id="titulo-principal">
-                Guias práticos para <span>acessibilidade digital.</span>
+                Guias práticas para Acessibilidade <span>Digital</span>
             </h1>
-            <p>Siga as nossas dicas e boas práticas para tornar todos os seus projetos realmente acessíveis e inclusivos.</p>
-        </div>
-            
-        <div class="img-decorativa" aria-hidden="true">
-            <img src="./IMG/decorativa-guia1.png" alt="">
-        </div>
+
+             <p>
+               Siga as nossas dicas e boas práticas
+               para tornar todos os seus projetos realmente
+               acessíveis e inclusivos
+            </p>
     </section>
     
     <section class="guides-list" aria-labelledby="lista-guias">
-        <h2 id="lista-guias"> Lista de guias disponíveis</h2>
+        <h2 id="lista-guias"> Lista de guias <span>disponíveis</span></h2>
         <div class="guides-grid">
             <article class="guide-card">
                 <a href="./Acessibilidade.html">
-                    <h3>O que é acessibilidade digital?</h3>
+                    <h3>Acessibilidade digital</h3>
                     <p>
                         Entenda os princípios, benefícios e impactos da
                         acessibilidade na inclusão digital.
                     </p>
                     <div class="guide-footer">
                         <span class="guide-link">
-                            Ler guia
+                            Acessar guia →
                         </span>
                     </div>
                 </a>
@@ -89,9 +94,8 @@
                    rel="noopener noreferrer">
 
                     <h3>
-                        WCAG 2.2 explicado na prática
+                        WCAG 2.2 na prática
                     </h3>
-
                     <p>
                         Conheça os princípios da WCAG e saiba como
                         aplicá-los em projetos reais.
@@ -99,7 +103,7 @@
 
                     <div class="guide-footer">
                         <span class="guide-link">
-                            Ler agora
+                            Acessar guia →
                         </span>
                     </div>
                 </a>
@@ -110,14 +114,14 @@
 
                 <a href="./Semantica.html">
 
-                    <h3>HTML semântico do básico ao avançado</h3>
+                    <h3>HTML semântico</h3>
                     <p>
                         Descubra como estruturar páginas acessíveis
                         utilizando apenas HTML5 semântico.
                     </p>
                     <div class="guide-footer">
                         <span class="guide-link">
-                            Ler agora
+                            Acessar guia →
                         </span>
                     </div>
 
@@ -129,52 +133,33 @@
             <article class="guide-card">
 
                 <a href="./Formulario.html">
-
-                    <h3>
-                        Formulários acessíveis
-                    </h3>
-
+                    <h3>Formulários acessíveis</h3>
                     <p>
                         Aprenda a construir formulários intuitivos,
                         acessíveis e compatíveis com leitores de tela.
                     </p>
-
                     <div class="guide-footer">
-
                         <span class="guide-link">
-                            Ler agora
+                            Acessar guia →
                         </span>
-
                     </div>
-
                 </a>
-
             </article>
 
-
             <article class="guide-card">
-
                 <a href="./Teclado.html">
-
-                    <h3>
-                        Navegação por teclado
-                    </h3>
-
+                    <h3>Navegação por teclado</h3>
                     <p>
                         Descubra como tornar seu site totalmente
                         navegável sem utilizar o mouse.
                     </p>
 
                     <div class="guide-footer">
-
                         <span class="guide-link">
-                            Ler agora
+                            Acessar guia →
                         </span>
-
                     </div>
-
                 </a>
-
             </article>
 
             <article class="guide-card">
@@ -186,7 +171,7 @@
                     </p>
                     <div class="guide-footer">
                         <span class="guide-link">
-                            Ler guia
+                            Acessar guia →
                         </span>
                     </div>
                 </a>
@@ -196,15 +181,18 @@
     </section>
 
     <section class="bunner-footer" aria-labelledby="titulo-banner">
-
-        <img src="./IMG/imagem-guias.png" alt="" aria-hidden="true">
-
+        <div class="span">
+            <span>PRATIQUE</span>
+            <span class="linha-azul" aria-hidden="true"></span>
+        </div>
+        
         <h2 id="titulo-banner">
-            Aprender é o primeiro passo, mas a prática é o que transforma
+            Aprender é o primeiro passo... 
+            <span>Mas a prática é o que transforma.</span>
         </h2>
-
         <p>
-            Nossos guias foram feitos para te ajudar a criar experiências digitais realmente inclusivas.
+            Nossos guias foram feitos para te ajudar a criar experiências 
+            digitais realmente inclusivas.
         </p>
 
         <a href="./ferramentas.html" class="explore">
@@ -217,67 +205,56 @@
 </main>
 
 
+<!-- FOOTER -->
 <footer class="footer">
+    <div class="footer-container">
 
-    <div class="footer-logo">
+        <!-- LOGO E DESCRIÇÃO -->
+        <div class="footer-identidade">
+            <a href="./index.html" class="footer-logo">
+                <img src="./IMG/logo.png"
+                     alt="AcessaDev - Acessibilidade na prática">
+            </a>
 
-        <img src="./IMG/logo-branco.png" alt="Acessa Dev">
+            <p>
+                Ferramentas, guias e componentes para ajudar
+                desenvolvedores a criarem experiências digitais
+                mais acessíveis.
+            </p>
+        </div>
 
+        <!-- NAVEGAÇÃO -->
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+            <h2>Navegação</h2>
+            <ul>
+                <li><a href="./index.html">Início</a></li>
+                <li><a href="./ferramentas.html">Ferramentas</a></li>
+                <li><a href="./Guias.html">Guias</a></li>
+                <li><a href="./componentes.html">Componentes</a></li>
+                <li><a href="./sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+
+        <!-- MENSAGEM -->
+        <div class="footer-mensagem">
+            <h2>Acessibilidade na prática.</h2>
+            <p>
+                Desenvolvendo uma web mais inclusiva
+                para todas as pessoas.
+            </p>
+        </div>
     </div>
 
-
-    <div class="footer-descricao">
-
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
         <p>
-            Ferramentas, guias e componentes para ajudar
-            desenvolvedores a criarem experiências digitais
-            mais acessíveis.
+            © 2026 AcessaDev. Todos os direitos reservados.
         </p>
 
+        <span>
+            Feito para uma web sem barreiras.
+        </span>
     </div>
-
-
-    <nav class="footer-nav" aria-label="Links do rodapé">
-
-        <h3>
-            Navegação
-        </h3>
-
-        <ul>
-
-            <li>
-                <a href="./index.html">Início</a>
-            </li>
-
-            <li>
-                <a href="./ferramentas.html">Ferramentas</a>
-            </li>
-
-            <li>
-                <a href="./Guias.html" aria-current="page">Guias</a>
-            </li>
-
-            <li>
-                <a href="#">Componentes</a>
-            </li>
-
-            <li>
-                <a href="#">Sobre</a>
-            </li>
-
-        </ul>
-
-    </nav>
-
-
-    <div class="footer-copy">
-
-        <p>
-            © 2026 AcessaDev.
-        </p>
-
-    </div>
-
 </footer>
 
 

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,7 +45,7 @@
         <article class="accessibility-guide-content">     
             <div class="principal">
                 <header class="accessibility-guide-header">
-                        <h1>O que é acessibilidade digital?</h1>
+                        <h1>O que é <span>Acessibilidade Digital?</span></h1>
 
                         <p class="accessibility-guide-introduction">
                             Entenda os princípios, benefícios e impactos da acessibilidade na inclusão digital.
@@ -98,7 +98,6 @@
             
                 <div class="accessibility-guide-benefits">
                     <article class="accessibility-guide-benefit-card">
-                        <i class="bi bi-people" aria-hidden="true"></i>
                         <h3>Inclusão</h3>
                         <p>
                             Permite que todas as pessoas tenham acesso à informação e aos serviços.
@@ -106,7 +105,6 @@
                     </article>
 
                     <article class="accessibility-guide-benefit-card">
-                        <i class="bi bi-graph-up-arrow" aria-hidden="true"></i>
                         <h3>Alcance</h3>
                         <p>
                             Você alcança mais usuários e melhora a experiência de todo mundo.
@@ -115,19 +113,12 @@
                     </article>
 
                     <article class="accessibility-guide-benefit-card">
-
-                        <i class="bi bi-shield-check" aria-hidden="true"></i>
-
                         <h3>Responsabilidade</h3>
-
                         <p>
                             É uma prática ética que promove igualdade e respeito à diversidade.
                         </p>
-
                     </article>
-
                 </div>
-
             </section>
 
             <section class="accessibility-guide-section" aria-labelledby="accessibility-beneficiados">
@@ -142,52 +133,56 @@
         </article>
     </main>
 
-    <footer class="footer" id="sobre">
-        <div class="footer-logo">
-            <img src="./IMG/logo-branco.png" alt="Acessa Dev">
-        </div>
+<footer class="footer">
+    <div class="footer-container">
 
-        <div class="footer-descricao">
+        <!-- LOGO E DESCRIÇÃO -->
+        <div class="footer-identidade">
+            <a href="./index.html" class="footer-logo">
+                <img src="./IMG/logo.png"
+                     alt="AcessaDev - Acessibilidade na prática">
+            </a>
+
             <p>
-                Ferramentas, guias e componentes para ajudar desenvolvedores a criarem experiências digitais mais acessíveis.
+                Ferramentas, guias e componentes para ajudar
+                desenvolvedores a criarem experiências digitais
+                mais acessíveis.
             </p>
         </div>
-        <nav class="footer-nav" aria-label="Links do rodapé">
-            <h3>Navegação</h3>
+
+        <!-- NAVEGAÇÃO -->
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+            <h2>Navegação</h2>
             <ul>
-                <li>
-                    <a href="./index.html">Início</a>
-                </li>
-
-                <li>
-                    <a href="./ferramentas.html">Ferramentas</a>
-                </li>
-
-                <li>
-                    <a href="./Guias.html">Guias</a>
-                </li>
-
-                <li>
-                    <a href="#componentes">Componentes</a>
-                </li>
-
-                <li>
-                    <a href="#sobre">Sobre</a>
-                </li>
-
+                <li><a href="./index.html">Início</a></li>
+                <li><a href="./ferramentas.html">Ferramentas</a></li>
+                <li><a href="./Guias.html">Guias</a></li>
+                <li><a href="./componentes.html">Componentes</a></li>
+                <li><a href="./sobre.html">Sobre</a></li>
             </ul>
-
         </nav>
 
-        <div class="footer-copy">
-
+        <!-- MENSAGEM -->
+        <div class="footer-mensagem">
+            <h2>Acessibilidade na prática.</h2>
             <p>
-                © 2026 Acessa Dev.
+                Desenvolvendo uma web mais inclusiva
+                para todas as pessoas.
             </p>
-
         </div>
+    </div>
 
-    </footer>
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            © 2026 AcessaDev. Todos os direitos reservados.
+        </p>
+
+        <span>
+            Feito para uma web sem barreiras.
+        </span>
+    </div>
+</footer>
 
     <script src="./script.js"></script>
 
