@@ -63,18 +63,13 @@
 
     </header>
 
-
     <main>
-
         <section class="contrast-cool" aria-labelledby="contraste-titulo">
-
             <div class="container">
 
                 <!-- CABEÇALHO -->
-
                 <h1 id="contraste-titulo">
-                    Verificador de Contraste
-                    de Cores WCAG
+                    Verificador de <span>Contraste de Cores</span>
                 </h1>
 
                 <p>
@@ -83,27 +78,19 @@
                     com as diretrizes WCAG 2.2.
                 </p>
 
-
                 <!-- CONFIGURAÇÃO DAS CORES -->
-
                 <section class="contrast-colors" aria-labelledby="colors-title">
-
                     <h2 id="colors-title">
                         Cores
                     </h2>
 
+                     <!-- COR DO TEXTO -->
                     <div class="color-fields">
-
-                        <!-- COR DO TEXTO -->
-
                         <div class="color-field">
-
                             <label for="text-color">
                                 Cor do texto
                             </label>
-
                             <div class="color-control">
-
                                 <input
                                     type="color"
                                     id="text-color"
@@ -111,11 +98,9 @@
                                     aria-label="Selecionar cor do texto">
 
                                 <div class="hex-wrapper">
-
                                     <label for="text-hex" class="sr-only">
                                         Código hexadecimal da cor do texto
                                     </label>
-
                                     <input
                                         type="text"
                                         id="text-hex"
@@ -131,30 +116,20 @@
                                         class="copy-button"
                                         data-copy="text-hex"
                                         aria-label="Copiar código da cor do texto">
-
                                         <i class="bi bi-copy" aria-hidden="true"></i>
-
                                     </button>
-
                                 </div>
-
                             </div>
-
                             <span id="text-error" class="field-error" role="alert"></span>
-
                         </div>
 
-
                         <!-- COR DO FUNDO -->
-
                         <div class="color-field">
-
                             <label for="background-color">
                                 Cor do fundo
                             </label>
 
                             <div class="color-control">
-
                                 <input
                                     type="color"
                                     id="background-color"
@@ -162,7 +137,6 @@
                                     aria-label="Selecionar cor do fundo">
 
                                 <div class="hex-wrapper">
-
                                     <label for="background-hex" class="sr-only">
                                         Código hexadecimal da cor do fundo
                                     </label>
@@ -182,78 +156,52 @@
                                         class="copy-button"
                                         data-copy="background-hex"
                                         aria-label="Copiar código da cor do fundo">
-
                                         <i class="bi bi-copy" aria-hidden="true"></i>
-
                                     </button>
-
                                 </div>
-
                             </div>
-
                             <span id="background-error" class="field-error" role="alert"></span>
-
                         </div>
-
                     </div>
-
                 </section>
 
-
                 <!-- TROCAR CORES -->
-
                 <button
                     type="button"
                     id="swap-colors"
                     class="swap-button"
                     aria-label="Trocar as cores do texto e do fundo">
-
                     <i class="bi bi-arrow-down-up" aria-hidden="true"></i>
 
                     <span class="sr-only">
                         Trocar cores
                     </span>
-
                 </button>
 
                   <!-- PRÉ-VISUALIZAÇÃO -->
-
                 <section class="contrast-preview" aria-labelledby="preview-title">
-
                     <h2 id="preview-title">
                         Pré-visualização
                     </h2>
 
                     <div id="preview" class="preview-box">
-
-                        <h3>
-                            Texto de exemplo
-                        </h3>
-
+                        <h3>Texto de exemplo</h3>
                         <p>
                             Exemplo de texto para você visualizar
                             o contraste entre as cores escolhidas.
                         </p>
-
                     </div>
-
                 </section>
-
             </div>
-
         </section>
 
-
                 <!-- RESULTADO -->
-
                 <section class="contrast-result" aria-labelledby="result-title">
-
                     <h2 id="result-title">
                         Resultado
                     </h2>
 
                     <div class="contrast-score" aria-live="polite" aria-atomic="true">
-
                         <strong id="contrast-ratio">
                             15.91:1
                         </strong>
@@ -261,7 +209,6 @@
                         <span id="contrast-level" class="level-badge">
                             AAA
                         </span>
-
                     </div>
 
                     <h3 id="result-message">
@@ -395,79 +342,57 @@
     </main>
 
 
-    <footer class="footer" id="sobre">
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
 
-        <div class="footer-logo">
-
-            <img src="./IMG/logo-branco.png" alt="Acessa Dev">
-
-        </div>
-
-
-        <div class="footer-descricao">
+        <!-- LOGO E DESCRIÇÃO -->
+        <div class="footer-identidade">
+            <a href="./index.html" class="footer-logo">
+                <img src="./IMG/logo.png"
+                     alt="AcessaDev - Acessibilidade na prática">
+            </a>
 
             <p>
                 Ferramentas, guias e componentes para ajudar
                 desenvolvedores a criarem experiências digitais
                 mais acessíveis.
             </p>
-
         </div>
 
-
-        <nav class="footer-nav" aria-label="Links do rodapé">
-
-            <h3>
-                Navegação
-            </h3>
-
+        <!-- NAVEGAÇÃO -->
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+            <h2>Navegação</h2>
             <ul>
-
-                <li>
-                    <a href="./index.html">
-                        Início
-                    </a>
-                </li>
-
-                <li>
-                    <a href="./ferramentas.html">
-                        Ferramentas
-                    </a>
-                </li>
-
-                <li>
-                    <a href="./Guias.html">
-                        Guias
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#">
-                        Componentes
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#sobre">
-                        Sobre
-                    </a>
-                </li>
-
+                <li><a href="./index.html">Início</a></li>
+                <li><a href="./ferramentas.html">Ferramentas</a></li>
+                <li><a href="./Guias.html">Guias</a></li>
+                <li><a href="./componentes.html">Componentes</a></li>
+                <li><a href="./sobre.html">Sobre</a></li>
             </ul>
-
         </nav>
 
-
-        <div class="footer-copy">
-
+        <!-- MENSAGEM -->
+        <div class="footer-mensagem">
+            <h2>Acessibilidade na prática.</h2>
             <p>
-                © 2026 AcessaDev.
+                Desenvolvendo uma web mais inclusiva
+                para todas as pessoas.
             </p>
-
         </div>
+    </div>
 
-    </footer>
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            © 2026 AcessaDev. Todos os direitos reservados.
+        </p>
 
+        <span>
+            Feito para uma web sem barreiras.
+        </span>
+    </div>
+</footer>
 
     <script src="./script.js"></script>
 

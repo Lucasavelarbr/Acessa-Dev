@@ -143,7 +143,7 @@ body{
 
 /* CONFIGURAÇÕES GERAIS */
 .accessibility-guide-page {
-    width: 90%;
+    width: 100%;
     background-color: var(--background);
     color: var(--texto);
     margin: 0 auto;

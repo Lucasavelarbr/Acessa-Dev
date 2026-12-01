@@ -272,24 +272,18 @@ body {
 .code-example {
     width: 100%;
     margin: 22px 0;
-
     overflow: hidden;
-
     background-color: var(--menu);
     border: 1px solid #18395F;
     border-radius: 14px;
-
     box-shadow: 0 4px 12px rgba(0, 16, 40, .10);
 }
 
 .code-example h3 {
     padding: 13px 18px;
-
     background-color: #0B2344;
     border-bottom: 1px solid #29476B;
-
     color: var(--detalhes);
-
     font-size: .9rem;
     font-weight: 900;
     letter-spacing: .5px;
@@ -298,12 +292,9 @@ body {
 .code-example pre {
     width: 100%;
     padding: 20px;
-
     overflow-x: auto;
-
     white-space: pre;
     tab-size: 4;
-
     scrollbar-width: thin;
     scrollbar-color: #42658C var(--menu);
 }

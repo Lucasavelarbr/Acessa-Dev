@@ -1,12 +1,16 @@
 :root {
-
-    --background: #ffff;
+   --background: #ffff;
     --botoes: #4920B4;
     --texto: #000;
     --text-secundário: #2f2e2e00;
+    --roxo-claro: #f4f0ff;
+    --roxo-destaque: #dfd7f7;
+    --menu: #001028;
+    --detalhes: #00bfff;
+    --span: #0063e5;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900;1000&display=swap');
 
 * {
     margin: 0;
@@ -34,6 +38,7 @@ body{
     z-index: 5;
 }
 
+/* MENU */
 .navbar{
     display: flex;
     align-items: center;
@@ -44,7 +49,7 @@ body{
     width: 100%;
     height: 100px;
     z-index: 4;
-    background-color: var(--background)
+    background-color: #001028;
 }
 
 .menu-toggle{
@@ -86,9 +91,10 @@ body{
     transition: all .5s ease-in-out;
     transform-origin: center;
     display: block;
-    background-color: var(--botoes);
+    background-color: #00B6F0;
 }
 
+/* ANIMAÇÃO DO HAMBURGER */
 .menu-toggle.active .bar:nth-child(1){
     transform: translateY(9px) rotate(45deg);
 }
@@ -99,6 +105,7 @@ body{
     transform: translateY(-11px) rotate(-45deg);
 }
 
+/* LISTA DO MENU */
 .nav-list{
     position: absolute;
     top: 0;
@@ -106,7 +113,7 @@ body{
     width: 45%;
     height: 70dvh;
     list-style-type: none;
-    background-color: var(--background);
+    background-color: var(--menu);
     transform: translateX(100%);
     transition: transform 1s ease-in-out;
     z-index: 1;
@@ -126,6 +133,13 @@ body{
 .nav-list a{
     text-decoration: none;
     font-size: 1.3rem;
+    color: var(--detalhes);
+}
+
+.nav-list a:focus-visible{
+     outline:3px solid #5B2EFF;
+    outline-offset:6px;
+    border-radius:16px;
 }
 
 .nav-list a:focus-visible{
@@ -136,10 +150,7 @@ body{
 
 
 
-/* =========================================
-   CONTAINER
-========================================= */
-
+/* CONTAINER */
 .contrast-cool {
     padding: 5rem 1rem 4rem;
 }
@@ -148,53 +159,53 @@ body{
     width: 100%;
 }
 
-/* =========================================
-   CABEÇALHO
-========================================= */
-
 .contrast-cool h1 {
     margin: 4rem 0 2rem;
-    color: var(--botoes);
+    color: var(--menu);
     font-size: 1.8rem;
     line-height: 1.2;
     text-align: center;
+    font-weight: 1000;
+}
+
+.contrast-cool h1 span{
+    color: var(--span);
 }
 
 .container > p {
-    max-width: 760px;
     margin: 0 0 3rem;
     color: var(--texto);
     font-size: 1.3rem;
     line-height: 1.4;
     text-align:center;
+    font-weight: 500;
 }
 
 
-/* =========================================
-   CARDS PRINCIPAIS
-========================================= */
+/* CARDS PRINCIPAIS */
 
 .contrast-colors,
 .contrast-result,
 .contrast-preview {
     margin-bottom: 1rem;
     padding: 1.25rem;
-    box-shadow: 0 0 20px -12px var(--texto);
-    background: var(--branco);
+    box-shadow: 0 0 20px -10px var(--texto);
+    background: linear-gradient(90deg,#f3f6fb, #b3d7fa);
+    border-radius: 14px;
 }
 
 .contrast-colors h2,
 .contrast-result h2,
 .contrast-preview h2 {
     margin: 1rem 0;
-    font-size: 1.25rem;
+    font-size: 1.3rem;
     line-height: 1.3;
-    color: var(--botoes);
+    color: var(--span);
+    font-weight: 900;
+    text-transform: uppercase;
 }
 
-/* =========================================
-   CAMPOS DE CORES
-========================================= */
+/* CAMPOS DE CORES */
 
 .color-field {
     margin-bottom: 2rem;
@@ -207,14 +218,13 @@ body{
 .color-field > label {
     display: block;
     margin-bottom: 1rem;
-    font-weight: 500;
+    font-weight: 900;
 }
 
 .color-control {
     display: flex;
     align-items: center;
-    gap: .80rem;
-    color: #290996;
+    gap: 1rem;
 }
 
 /* =========================================
@@ -233,7 +243,7 @@ body{
 }
 
 .color-control input[type="color"]:focus-visible {
-    outline: 3px solid var(--roxo);
+    outline: 3px solid var(--span);
     outline-offset: 3px;
 }
 
@@ -247,10 +257,7 @@ body{
 }
 
 
-/* =========================================
-   HEX
-========================================= */
-
+/* HEX */
 .hex-wrapper {
     min-width: 0;
     flex: 1;
@@ -264,7 +271,7 @@ body{
 }
 
 .hex-wrapper:focus-visible{
-     outline: 3px solid var(--roxo);
+    outline: 3px solid var(--span);
     outline-offset: 3px;
 }
 
@@ -275,7 +282,7 @@ body{
     border: 0;
     outline: 0;
     background: transparent;
-    color: var(--botoes);
+    color: var(--span);
     font-size: 1.2rem;
     font-weight: 700;
 }
@@ -288,7 +295,7 @@ body{
     place-items: center;
     border: 0;
     background: transparent;
-    color: var(--botoes);
+    color: var(--span);
     cursor: pointer;
     font-size: 1.15rem;
 }
@@ -298,10 +305,7 @@ body{
     outline-offset: -3px;
 }
 
-/* =========================================
-   MENSAGENS DE ERRO
-========================================= */
-
+/*  MENSAGENS DE ERRO */
 .field-error {
     display: block;
     min-height: 1.25rem;
@@ -310,9 +314,7 @@ body{
     font-size: .8rem;
 }
 
-/* =========================================
-   TROCAR CORES
-========================================= */
+/* TROCAR CORES */
 .swap-button {
     width: 20%;
     min-height: 50px;
@@ -320,9 +322,8 @@ body{
     align-items: center;
     justify-content: center;
     margin: 1rem auto;
-    background: var(--botoes);
+    background: var(--span);
     color: var(--background);
-    cursor: pointer;
     font-size: 2rem;
     border: none;
     border-radius: 10px;
@@ -333,9 +334,7 @@ body{
     outline-offset: 3px;
 }
 
-/* =========================================
-   RESULTADO
-========================================= */
+/*  RESULTADO */
 .contrast-score {
     display: flex;
     align-items: center;
@@ -365,9 +364,12 @@ body{
 }
 
 
-/* =========================================
-   MENSAGEM
-========================================= */
+/* MENSAGEM */
+
+.contrast-result{
+    width: 90%;
+    margin: 0 auto;
+}
 
 .contrast-result h3 {
     margin: .75rem 0 .4rem;
@@ -382,9 +384,7 @@ body{
 }
 
 
-/* =========================================
-   RESULTADOS WCAG
-========================================= */
+/* RESULTADOS WCAG */
 .wcag-row {
     display: flex;
     align-items: center;
@@ -394,15 +394,14 @@ body{
     padding: .75rem;
     font-size: 1rem;
     font-weight: 700;
-
 }
 
 .wcag-row small {
     display: block;
     margin-top: .3rem;
-    color: var(--botoes);
+    color: var(--span);
     font-size: .85rem;
-    font-weight: 400;
+    font-weight: 1000;
 }
 
 .wcag-status {
@@ -439,25 +438,23 @@ body{
 
 .wcag-status i {
     color: var(--sucesso);
-
     font-size: 1.25rem;
 }
 
-/* =========================================
-   DETALHES TÉCNICOS
-========================================= */
+/* DETALHES TÉCNICOS */
 .technical-details {
     margin-top: 1rem;
 }
 
 .technical-details summary {
-    color: var(--botoes);
+    color: var(--span);
     cursor: pointer;
-    font-weight: 700;
+    font-weight: 1000;
+    font-size: 1.3rem;
 }
 
 .technical-details summary:focus-visible {
-    outline: 3px solid var(--roxo);
+    outline: 3px solid var(--span);
     outline-offset: 4px;
     border-radius: 4px;
 }
@@ -465,7 +462,7 @@ body{
 .technical-content {
     padding-top: 1rem;
     color: var(--texto-secundario);
-    font-size: .9rem;
+    font-size: 1.1rem;
     line-height: 1.6;
 }
 
@@ -478,9 +475,7 @@ body{
 }
 
 
-/* =========================================
-   PRÉ-VISUALIZAÇÃO
-========================================= */
+/* PRÉ-VISUALIZAÇÃO */
 .preview-box {
     min-height: 220px;
     display: flex;
@@ -488,12 +483,13 @@ body{
     align-items: center;
     justify-content: center;
     padding: 2rem;
-    border: 1px solid var(--borda);
     border-radius: 12px;
     text-align: center;
     transition:
         background-color .2s ease,
         color .2s ease;
+    box-shadow: 0 0 20px -11px var(--texto);
+    
 }
 
 .preview-box h3 {
@@ -511,65 +507,131 @@ body{
 }
 
 
-/* FOOOTER */
-.footer{
-    background-color: #290996;
-    color: #fff;
-    padding: 2rem 1.6rem;
-    border-radius: 24px 24px 0 0;
-    margin-top: 5rem;
+/* FOOTER */
+.footer {
+    width: 100%;
+    background-color: #001028;
+    color: #FFFFFF;
+    padding: 35px 22px 0;
+    border-top: 3px solid #007BFF;
+    margin-top: 4rem;
 }
 
-.footer-logo img{
-    width: 60%;
-    margin-left: .3rem;
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-.footer-descricao p{
-    font-size: 1.2rem;
-    margin-left: 2rem;
-    line-height: 1.7;
-    margin-top: -30px;
-    margin-bottom: 30px;
+/* IDENTIDADE */
+.footer-logo {
+    display: inline-block;
+    width: 170px;
+    margin-bottom: 15px;
 }
 
-.footer-nav{
-    margin-bottom: 3rem;
+.footer-logo img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
-.footer-nav h3{
-    margin-bottom: 1rem;
-    font-size: 1.8rem;
-    font-weight: 700;
-    margin-left: 2rem;
+.footer-identidade p {
+    max-width: 420px;
+    color: #C4D5EA;
+    font-size: 1rem;
+    line-height: 1.6;
 }
 
-.footer-nav ul{
-    list-style-type: none;
-}
-
-.footer-nav li{
-    margin-bottom: .9rem;
-    margin-left: 2rem;
-}
-
-.footer-nav a{
+/* NAVEGAÇÃO */
+.footer-nav h2 {
+    color: #FFFFFF;
+    font-family: 'Nunito Sans', sans-serif;
     font-size: 1.3rem;
-    color: var(--background);
+    font-weight: 900;
+    margin-bottom: 18px;
+}
+
+.footer-nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-nav a {
+    display: inline-block;
+    color: #D6E5F8;
+    font-size: 1rem;
+    font-weight: 600;
     text-decoration: none;
-    cursor: pointer;
+    transition: color .3s ease;
 }
 
-.footer-nav a:focus-visible{
-    outline: 2px solid #FFFFFF;
-    outline-offset: 4px;
-    border-radius: 4px;
+.footer-nav a:hover {
+    color: #00B6F0;
 }
 
-.footer-copy{
+.footer-nav a:focus-visible {
+    outline: 3px solid #00B6F0;
+    outline-offset: 5px;
+    border-radius: 3px;
+}
+
+/* MENSAGEM */
+.footer-mensagem {
+    border-left: 3px solid #007BFF;
+    padding-left: 15px;
+}
+
+.footer-mensagem h2 {
+    color: #FFFFFF;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 900;
+
+    margin-bottom: 7px;
+}
+
+.footer-mensagem p {
+    color: #AFC5E2;
+    font-size: .95rem;
+    line-height: 1.5;
+}
+
+/* COPYRIGHT */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding: 22px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #24466F;
     text-align: center;
-    font-size: 1.3rem;
-    margin-bottom: 20px;
+}
+
+.footer-bottom p {
+    color: #D6E5F8;
+    font-size: .85rem;
+    line-height: 1.5;
+}
+
+.footer-bottom span {
+    color: #00B6F0;
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+
+/* REDUÇÃO DE MOVIMENTO */
+@media (prefers-reduced-motion: reduce) {
+    .footer * {
+        transition: none !important;
+    }
 }
 
 /* TABLET */

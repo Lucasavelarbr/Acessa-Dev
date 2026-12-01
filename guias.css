@@ -137,7 +137,7 @@ body{
 }
 
 .nav-list a:focus-visible{
-     outline:3px solid #5B2EFF;
+     outline:3px solid var(--span);
     outline-offset:6px;
     border-radius:16px;
 }
@@ -153,9 +153,6 @@ body{
     background-size: auto 100%;
 }
 
-.principal{
-    width: 80%;
-}
 
 /* SUBTÍTULO */
 .span{
@@ -163,15 +160,16 @@ body{
     align-items: center;
     gap: 16px;
     margin-top: 2rem;
-    font-size: .80rem;
+    font-size: .7rem;
     font-weight: 700;
     letter-spacing: 1px;
     color: var(--background);
     margin-left: 5px;
+    margin-bottom: 1rem;
 }
 
 .linha-azul {
-    width: 45px;
+    width: 30px;
     height: 3px;
     border-radius: 5px;
     background-color: var(--detalhes);
@@ -338,7 +336,6 @@ h1 span{
 }
 
 /* IDENTIDADE */
-
 .footer-logo {
     display: inline-block;
     width: 170px;
@@ -443,9 +440,7 @@ h1 span{
 /* =========================
    REDUÇÃO DE MOVIMENTO
 ========================= */
-
 @media (prefers-reduced-motion: reduce) {
-
     .footer * {
         transition: none !important;
     }

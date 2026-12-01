@@ -42,8 +42,12 @@
 
 <main>
     <section class="secao-principal" aria-labelledby="titulo-principal">
+        <div class="span">
+            <span>FERRAMENTAS</span>
+            <span class="linha-azul" aria-hidden="true"></span>
+        </div>
         <h1 id="titulo-principal">
-            Ferramentas para criar experiências realmente <span>acessíveis</span>
+            Ferramentas para criar experiências <span>acessíveis</span>
         </h1>
 
         <p>
@@ -54,7 +58,7 @@
     <section class="tools" aria-labelledby="titulo-ferramentas">
         <div class="container">
             <h2 id="titulo-ferramentas" class="visually-hidden">
-                Ferramentas de acessibilidade
+                Ferramentas de <span>Acessibilidade</span>
             </h2>
 
             <div class="tools-grid">
@@ -69,9 +73,11 @@
                         Verifique o contraste entre cores e garanta conformidade com WCAG.
                     </p>
 
-                    <span class="tools-link">
-                        Abrir ferramenta
-                    </span>
+                     <div class="guide-footer">
+                        <span class="guide-link">
+                            Acessar guia →
+                        </span>
+                    </div>
                 </a>
 
                 <a href="./Fontes.html" class="tools-card">
@@ -85,9 +91,11 @@
                         Verifique o tamanho adequado da fonte do seu site em conformidade com a WCAG.
                     </p>
 
-                    <span class="tools-link">
-                        Abrir ferramenta
-                    </span>
+                     <div class="guide-footer">
+                        <span class="guide-link">
+                            Acessar guia →
+                        </span>
+                    </div>
                 </a>
 
                 <a href="Gerador.html" class="tools-card">
@@ -101,9 +109,11 @@
                         Descubra se suas imagens possuem texto alternativo adequado.
                     </p>
 
-                    <span class="tools-link">
-                        Abrir ferramenta
-                    </span>
+                     <div class="guide-footer">
+                        <span class="guide-link">
+                            Acessar guia →
+                        </span>
+                    </div>
                 </a>
 
                 <a href="#" class="tools-card">
@@ -117,9 +127,11 @@
                         Avalie seu projeto utilizando um checklist completo da WCAG.
                     </p>
 
-                    <span class="tools-link">
-                        Abrir ferramenta
-                    </span>
+                    <div class="guide-footer">
+                        <span class="guide-link">
+                            Acessar guia →
+                        </span>
+                    </div>
                 </a>
 
                 <a href="#" class="tools-card">
@@ -133,9 +145,11 @@
                         Verifique a tipografia dos parágrafos do seu site.
                     </p>
 
-                    <span class="tools-link">
-                        Abrir ferramenta
-                    </span>
+                     <div class="guide-footer">
+                        <span class="guide-link">
+                            Acessar guia →
+                        </span>
+                    </div>
                 </a>
 
                 <a href="./Ocular.html" class="tools-card">
@@ -149,9 +163,11 @@
                         Verifique a tipografia dos parágrafos do seu site.
                     </p>
 
-                    <span class="tools-link">
-                        Abrir ferramenta
-                    </span>
+                     <div class="guide-footer">
+                        <span class="guide-link">
+                            Acessar guia →
+                        </span>
+                    </div>
                 </a>
 
             </div>
@@ -160,49 +176,66 @@
 
     <section class="final" aria-labelledby="titulo-final">
         <div class="final-container">
-
-            <img src="./IMG/final.png" alt="" aria-hidden="true">
-
             <h3 id="titulo-final">
                 Construa para TODOS!
             </h3>
-
             <p>
                 Nossas ferramentas são simples e te ajudam a criar produtos digitais inclusivos e acessíveis para todas as pessoas.
             </p>
-
         </div>
     </section>
 
 </main>
 
+<!-- FOOTER -->
 <footer class="footer">
+    <div class="footer-container">
 
-    <div class="footer-logo">
-        <img src="./IMG/logo-branco.png" alt="Acessa Dev">
+        <!-- LOGO E DESCRIÇÃO -->
+        <div class="footer-identidade">
+            <a href="./index.html" class="footer-logo">
+                <img src="./IMG/logo.png"
+                     alt="AcessaDev - Acessibilidade na prática">
+            </a>
+
+            <p>
+                Ferramentas, guias e componentes para ajudar
+                desenvolvedores a criarem experiências digitais
+                mais acessíveis.
+            </p>
+        </div>
+
+        <!-- NAVEGAÇÃO -->
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+            <h2>Navegação</h2>
+            <ul>
+                <li><a href="./index.html">Início</a></li>
+                <li><a href="./ferramentas.html">Ferramentas</a></li>
+                <li><a href="./Guias.html">Guias</a></li>
+                <li><a href="./componentes.html">Componentes</a></li>
+                <li><a href="./sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+
+        <!-- MENSAGEM -->
+        <div class="footer-mensagem">
+            <h2>Acessibilidade na prática.</h2>
+            <p>
+                Desenvolvendo uma web mais inclusiva
+                para todas as pessoas.
+            </p>
+        </div>
     </div>
 
-    <div class="footer-descricao">
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
         <p>
-            Ferramentas, guias e componentes para ajudar
-            desenvolvedores a criarem experiências digitais
-            mais acessíveis.
+            © 2026 AcessaDev. Todos os direitos reservados.
         </p>
-    </div>
 
-    <nav class="footer-nav" aria-label="Links do rodapé">
-        <h3>Navegação</h3>
-        <ul>
-            <li><a href="./index.html">Início</a></li>
-            <li><a href="./ferramentas.html" aria-current="page">Ferramentas</a></li>
-            <li><a href="./Guias.html">Guias</a></li>
-            <li><a href="#">Componentes</a></li>
-            <li><a href="#">Sobre</a> </li>
-        </ul>
-    </nav>
-
-    <div class="footer-copy">
-        <p>© 2026 AcessaDev</p>
+        <span>
+            Feito para uma web sem barreiras.
+        </span>
     </div>
 </footer>
 

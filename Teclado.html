@@ -44,7 +44,7 @@
         <article class="keyboard-guide-content">
             <div class="principal">
                 <header class="keyboard-guide-header">
-                    <h1>Navegação por teclado</h1>
+                    <h1><span>Navegação</span> por teclado</h1>
                     <p class="keyboard-guide-introduction">Descubra como tornar seu site totalmente navegável sem utilizar o mouse.</p>
                 </header>
 
@@ -63,31 +63,19 @@
             
             <section class="keyboard-guide-section" aria-labelledby="keyboard-importancia">
                 <div class="keyboard-guide-section-heading">
-                    <div class="keyboard-guide-section-icon" aria-hidden="true">
-                        <i class="bi bi-universal-access"></i>
-                    </div>
-
                     <h2 id="keyboard-importancia">Por que a navegação por teclado importa?</h2>
                 </div>
-
                 <p>Muitas pessoas utilizam o teclado para navegar na internet, incluindo pessoas com deficiência motora, pessoas cegas e usuários que preferem não utilizar o mouse.</p>
-
                 <p>Uma interface acessível permite que todos os elementos importantes possam ser encontrados, compreendidos e acionados apenas com o teclado.</p>
             </section>
 
             <section class="keyboard-guide-section" aria-labelledby="keyboard-teclas">
                 <div class="keyboard-guide-section-heading">
-                    <div class="keyboard-guide-section-icon" aria-hidden="true">
-                        <i class="bi bi-command"></i>
-                    </div>
-
                     <h2 id="keyboard-teclas">Teclas mais importantes</h2>
                 </div>
-
                 <div class="keyboard-guide-keys">
                     <article class="keyboard-guide-key-card">
                         <kbd>Tab</kbd>
-
                         <div>
                             <h3>Avançar</h3>
                             <p>Move o foco para o próximo elemento interativo.</p>
@@ -96,7 +84,6 @@
 
                     <article class="keyboard-guide-key-card">
                         <kbd>Shift + Tab</kbd>
-
                         <div>
                             <h3>Voltar</h3>
                             <p>Move o foco para o elemento interativo anterior.</p>
@@ -105,7 +92,6 @@
 
                     <article class="keyboard-guide-key-card">
                         <kbd>Enter</kbd>
-
                         <div>
                             <h3>Ativar</h3>
                             <p>Abre links e ativa botões que estão em foco.</p>
@@ -114,7 +100,6 @@
 
                     <article class="keyboard-guide-key-card">
                         <kbd>Espaço</kbd>
-
                         <div>
                             <h3>Acionar botão</h3>
                             <p>Ativa botões, caixas de seleção e outros controles.</p>
@@ -125,10 +110,6 @@
 
             <section class="keyboard-guide-section" aria-labelledby="keyboard-foco">
                 <div class="keyboard-guide-section-heading">
-                    <div class="keyboard-guide-section-icon" aria-hidden="true">
-                        <i class="bi bi-bullseye"></i>
-                    </div>
-
                     <h2 id="keyboard-foco">Nunca esconda o foco</h2>
                 </div>
 
@@ -149,17 +130,12 @@
 
             <section class="keyboard-guide-section" aria-labelledby="keyboard-botoes">
                 <div class="keyboard-guide-section-heading">
-                    <div class="keyboard-guide-section-icon" aria-hidden="true">
-                        <i class="bi bi-cursor"></i>
-                    </div>
-
                     <h2 id="keyboard-botoes">Use o elemento certo</h2>
                 </div>
 
                 <p>Elementos nativos já funcionam com o teclado. Um <code>button</code> pode ser ativado com Enter e Espaço, enquanto uma <code>div</code> não possui esse comportamento automaticamente.</p>
 
                 <div class="keyboard-guide-code-comparison">
-
                     <figure class="keyboard-guide-code">
                         <figcaption class="keyboard-guide-code-header">
                             <span>Evite</span>
@@ -185,10 +161,6 @@
 
             <section class="keyboard-guide-section" aria-labelledby="keyboard-pular">
                 <div class="keyboard-guide-section-heading">
-                    <div class="keyboard-guide-section-icon" aria-hidden="true">
-                        <i class="bi bi-skip-forward"></i>
-                    </div>
-
                     <h2 id="keyboard-pular">Ofereça um atalho para o conteúdo</h2>
                 </div>
 
@@ -210,8 +182,6 @@
             </section>
 
             <aside class="keyboard-guide-highlight">
-                <i class="bi bi-lightbulb" aria-hidden="true"></i>
-
                 <div>
                     <strong>Teste seu próprio site</strong>
 
@@ -222,33 +192,56 @@
         </article>
     </main>
 
-    <footer class="footer" id="sobre">
+    <footer class="footer">
+    <div class="footer-container">
 
-        <div class="footer-logo">
-            <img src="./IMG/logo-branco.png" alt="Acessa Dev">
+        <!-- LOGO E DESCRIÇÃO -->
+        <div class="footer-identidade">
+            <a href="./index.html" class="footer-logo">
+                <img src="./IMG/logo.png"
+                     alt="AcessaDev - Acessibilidade na prática">
+            </a>
+
+            <p>
+                Ferramentas, guias e componentes para ajudar
+                desenvolvedores a criarem experiências digitais
+                mais acessíveis.
+            </p>
         </div>
 
-        <div class="footer-descricao">
-            <p>Ferramentas, guias e componentes para ajudar desenvolvedores a criarem experiências digitais mais acessíveis.</p>
-        </div>
-
-        <nav class="footer-nav" aria-label="Links do rodapé">
-            <h3>Navegação</h3>
-
+        <!-- NAVEGAÇÃO -->
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+            <h2>Navegação</h2>
             <ul>
                 <li><a href="./index.html">Início</a></li>
                 <li><a href="./ferramentas.html">Ferramentas</a></li>
                 <li><a href="./Guias.html">Guias</a></li>
-                <li><a href="./index.html#componentes">Componentes</a></li>
-                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="./componentes.html">Componentes</a></li>
+                <li><a href="./sobre.html">Sobre</a></li>
             </ul>
         </nav>
 
-        <div class="footer-copy">
-            <p>© 2026 Acessa Dev.</p>
+        <!-- MENSAGEM -->
+        <div class="footer-mensagem">
+            <h2>Acessibilidade na prática.</h2>
+            <p>
+                Desenvolvendo uma web mais inclusiva
+                para todas as pessoas.
+            </p>
         </div>
+    </div>
 
-    </footer>
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            © 2026 AcessaDev. Todos os direitos reservados.
+        </p>
+
+        <span>
+            Feito para uma web sem barreiras.
+        </span>
+    </div>
+</footer>
 
     <script src="./script.js"></script>
 
