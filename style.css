@@ -1,6 +1,5 @@
 :root {
-
-    --background: #ffff;
+   --background: #ffff;
     --botoes: #4920B4;
     --texto: #000;
     --text-secundário: #2f2e2e00;
@@ -8,6 +7,7 @@
     --roxo-destaque: #dfd7f7;
     --menu: #001028;
     --detalhes: #00bfff;
+    --span: #0063e5;
 }
 
 @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900;1000&display=swap');
@@ -214,12 +214,13 @@ h1 span{
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 15px 15px;
+    padding: 20px 25px;
     border-radius: 10px;
     text-decoration: none;
     color: var(--background);
-    font-size: 1rem;
-    font-weight: 700;
+    font-size: 1.2rem;
+    font-weight: 1000;
+    white-space: nowrap
 }
 
 .botao-explorar{
@@ -238,7 +239,7 @@ h1 span{
 }
 
 .acessibilidade h2{
-    font-size: 1.2rem;
+    font-size: 1.3rem;
     text-align: center;
     margin-bottom: 2rem;
     color: var(--menu);
@@ -247,7 +248,7 @@ h1 span{
 }
 
 .acessibilidade h2 span{
-    color: #0063e5;
+    color: var(--span);
 }
 
 .acessibilidade p{
@@ -269,13 +270,14 @@ h1 span{
 .acessibilidade-conteudo h3{
     font-size: 1.1rem;
     margin-bottom: .5rem;
-    color: var(--menu);
+    color: var(--span);
     font-weight: 1000;
 }
 
 .acessibilidade-conteudo p{
-    font-size: 1rem;
+    font-size: 1.1rem;
     line-height: 1.2;
+    font-weight: 500;
 }
 
 /* YOUTUBE */
@@ -329,7 +331,7 @@ h1 span{
 }
 
 .youtube-button{
-    width: 90%;
+    width: 100%;
     text-decoration: none;
     color: var(--background);
     background: linear-gradient(180deg, #ff0000,#901919);
@@ -351,8 +353,8 @@ h1 span{
 }
 
 .recursos-header h2{
-    color: var(--menu);
-    font-size: 1.2rem;
+    color: var(--texto);
+    font-size: 1.5rem;
     font-weight: 900;
     text-align: center;
     letter-spacing: -.5px;
@@ -360,13 +362,14 @@ h1 span{
 }
 
 .recursos-header h2 span{
-    color: #007BFF;
+    color: var(--span);
 }
 
-.recursos p{
+.recursos-header p{
     font-size: 1rem;
     font-weight: 500;
     line-height: 1.5;
+    text-align: center;
 }
 
 /* CONTAINER DOS CARDS */
@@ -380,6 +383,7 @@ h1 span{
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    justify-content: center;
     padding: 20px;
     background: linear-gradient(90deg, #f3f6fb, #c6def6);
     border-radius: 10px;
@@ -395,15 +399,15 @@ h1 span{
     margin-bottom: 14px;
 }
 
-.recurso-card h3{
-    font-size: 1.2rem;
+.recurso-topo h3{
+    font-size: 1.5rem;
     font-weight: 800;
-    color: var(--menu);
+    color: var(--texto);
 }
 
 .recurso-card p{
-    color: var(--menu);
-    font-size: 1rem;
+    color: var(--texto);
+    font-size: 1.2rem;
     font-weight: 500;
     margin-bottom: 20px;
 }
@@ -435,8 +439,8 @@ h1 span{
 
 /* TÍTULO */
 .passos-card h2 {
-    color: #001028;
-    font-size: 1.65rem;
+    color: var(--texto);
+    font-size: 1.5rem;
     font-weight: 900;
     line-height: 1.15;
     letter-spacing: -0.6px;
@@ -506,79 +510,6 @@ h1 span{
     margin: 0;
 }
 
-
-/* TABLET E DESKTOP */
-
-@media (min-width: 768px) {
-
-    .passo-a-passo {
-        padding: 55px 6%;
-    }
-
-    .passos-card {
-        padding: 30px;
-    }
-
-    .passos-card h2 {
-        font-size: 2rem;
-    }
-
-    .passo-item {
-        gap: 18px;
-        padding: 12px 0;
-    }
-
-    .passo-numero {
-        width: 42px;
-        height: 42px;
-        min-width: 42px;
-    }
-
-    .passo-conteudo h3 {
-        font-size: 1.15rem;
-    }
-
-    .passo-conteudo p {
-        font-size: 1rem;
-    }
-
-    .alinhamento {
-        margin-top: 30px;
-    }
-
-    .alinhamento > h2 {
-        font-size: 1.4rem;
-    }
-
-    .alinhamento-grid {
-        gap: 18px;
-    }
-
-    .alinhamento-card {
-        padding: 18px;
-    }
-
-    .alinhamento-card h3 {
-        font-size: .95rem;
-    }
-
-    .alinhamento-card p {
-        font-size: .85rem;
-    }
-
-}
-
-/* MOVIMENTO REDUZIDO */
-@media (prefers-reduced-motion: reduce) {
-
-    .passo-a-passo *,
-    .passo-a-passo *::before,
-    .passo-a-passo *::after {
-        transition: none !important;
-    }
-
-}
-
 /* FOOTER */
 .footer {
     width: 100%;
@@ -597,7 +528,6 @@ h1 span{
 }
 
 /* IDENTIDADE */
-
 .footer-logo {
     display: inline-block;
     width: 170px;
@@ -698,19 +628,31 @@ h1 span{
     font-weight: 700;
 }
 
-
-/* =========================
-   REDUÇÃO DE MOVIMENTO
-========================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .footer * {
-        transition: none !important;
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
     }
 
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
+.secao-principal {
+    animation: aparecer 1.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.acessibilidade,
+.youtube-card,
+.recursos,
+.passo-a-passo,
+.footer {
+    animation: aparecer linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+}
 
 /* TABLET */
 @media (min-width: 37.5rem){
@@ -719,39 +661,49 @@ h1 span{
         left: 30px;
     }
 
+    .span{
+        display: none;
+    }
+
     .secao-principal {
         padding: 0 40px;
+        display: flex;
+        justify-content: center;
     }
 
     .secao-principal h1 {
-        font-size: 2rem;
-        max-width: 80%;
-        margin: 150px auto 20px;
+        font-size: 3rem;
+        width: 100%;
+        margin: 100px auto 20px;
         text-align: center;
     }
 
     .secao-principal p {
-        font-size: 1.2rem;
+        font-size: 1.5rem;
         max-width: 80%;
         text-align: center;
         margin: 0 auto 50px;
     }
 
-    .img-decorativa img{
-        display: none;
+    .botao-principal{
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+        width: 85%;
+        margin-bottom: 3rem;
     }
 
-    .botao-comecar{
-        height: 60px;
-        width: 50%;
-        border-radius: 10px;
-        text-decoration: none;
-        margin: 0 auto ;
-        display: block;
-        color: var(--background);
-        font-size: 1.8rem;
-        font-weight: 600;
-        text-align: center;
+    .botao-explorar,
+    .botao-youtube {
+        flex: 1;
+        min-width: 0;
+        white-space: nowrap;
+        font-weight: 1000;
+        font-size: 1.3rem;
+    }
+
+     .botao-youtube {
+        margin-bottom: 0;
     }
 
     .acessibilidade{
@@ -762,8 +714,7 @@ h1 span{
         font-size: 2.2rem;
         text-align: center;
         margin-bottom: 3rem;
-        color: var(--botoes);
-        margin-top: 2rem;
+        color: var(--texto);
     }
 
     .acessibilidade p{
@@ -779,53 +730,77 @@ h1 span{
         margin: 0 auto;
     }
 
-    .acessibilidade-item{
-        display: flex;
-        gap: 1.5rem;
-    }
-
-    .acessibilidade-icone{
-        width: 70px;
-        height: 70px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .acessibilidade-icone i{
-        font-size: 2rem;
-        color: #4920B4;
-        font-weight: bold;
-        margin-top: -35px;
-        margin-right: 10px;
-    }
-
     .acessibilidade-conteudo h3{
-        font-size: 1.5rem;
+        font-size: 1.7rem;
         margin-bottom: 2rem;
-        color: var(--botoes);
+        color: var(--span);
     }
 
-    .tag{
-        font-size: 1.3rem;
-        font-weight: 700;
+    .acessibilidade-conteudo p{
+        font-size: 1.5rem;
+        line-height: 1.2;
+        font-weight: 500;
+    }
+
+    /* YOUTUBE */
+    .youtube-card{
+        width: 80%;
+        padding: 25px 20px;
+    }
+
+    /* INDICADOR AZUL LATERAL */
+    .youtube-indicator{
+        width: 6px;
+        background-color: var(--span);
         border-radius: 10px;
-        margin-left: 10px;
     }
 
+    /* ETIQUETA */
+    .youtube-label{
+        color: var(--span);
+        font-size: 1.2rem;
+    }
+
+    /* TÍTULO */
+    .youtube-content h2{
+        color: var(--texto);
+        font-weight: 800;
+        margin: 8px 0;
+        font-size: 2.5rem;
+    }
+
+    .youtube-content p{
+        color: var(--texto);
+        font-size: 1.6rem;
+        font-weight: 600;
+    }
+
+    .youtube-button{
+        font-size: 1.8rem;
+    }
+
+    .youtube-caption{
+        font-size: 1.7rem;
+        font-weight: 1000;
+    }
+
+    /* RECURSO */
     .recursos h2{
+        font-size: 3rem;
+        margin-bottom: 2rem;
+    }
+
+    .recursos p{
         font-size: 2rem;
         text-align: center;
-        max-width: 80%;
-        margin: 0 auto 50px;
+        margin-bottom: 3rem;
     }
 
-    .recursos-lista{
-        display: flex;
-        flex-direction: row;
-        gap: 2rem;
-        max-width: 90%;
-        margin: 0 auto 50px;
+    /* CONTAINER DOS CARDS */
+    .recursos-container{
+        max-width: 80%;
+        margin: 2rem auto 3rem;
+        gap: 3rem;
     }
 
     .recurso-card{
@@ -838,154 +813,149 @@ h1 span{
         box-shadow: 0 0 10px -6px black;
     }
 
-    .recurso-icone i{
-        font-size: 2rem;
-        color: var(--botoes);
-        font-weight: bold;
-    }
-
-    .recurso-conteudo h3{
-        margin-bottom: .45rem;
-        font-size: 1.3rem;
+    .recurso-card h3{
+        font-size: 2.5rem;
         color: #000;
     }
 
-    .recurso-conteudo p{
-        font-size: 1rem;
+    .recurso-card p{
+        font-size: 2rem;
         line-height: 1.5;
     }
 
-    .seta{
-        color: var(--botoes);
-        font-size: 1.5rem;
+    /* LINK */
+    .recurso-link{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--span);
+        font-weight: 1000;
+        font-size: 2rem;
     }
 
     .recurso-card:focus-visible{
-        outline:3px solid #5B2EFF;
+        outline:3px solid var(--span);
         outline-offset:6px;
         border-radius:16px;
     }
 
-    .decoração img{
-        width: 70%;
-        height: auto;
-        display: block;
-        margin: 0 auto;
+    /* CARD DOS PASSOS */
+    .passos-card {
+        width: 90%;
+        margin: 0 auto 3rem;
     }
 
-    /* Passo a Passo */
-    .passos{
-        padding: 3rem 1rem;
-        width: 80%;
-        display: block;
-        margin: 0 auto;
-    }
-
-    .passos h2{
-        font-size: 2rem;
-        text-align: center;
-        max-width: 80%;
-        margin: 30px auto;
-    }
-
-    .passos-lista{
-        max-width: 70%;
-        margin: 0 auto;
-    }
-
-    .passo{
-        border-bottom: 2px dotted var(--botoes);
-    }
-
-    .numero{
+    /* TÍTULO */
+    .passos-card h2 {
+        color: var(--texto);
         font-size: 1.8rem;
     }
 
-    .passo-conteudo{
-        padding-top: .5rem;
+    .passos-card h2 span {
+        color: var(--span);
     }
 
-    .passo-conteudo h3{
-        margin: 1rem 0 .5rem;
+    /* NUMERAÇÃO */
+    .passo-numero {
+        width: 60px;
+        height: 60px;
         font-size: 1.8rem;
     }
 
-    .passo-conteudo p{
-        font-size: 1.3rem;
-        line-height: 1.1;
-        color: #000;
+    .passo-conteudo h3 {
+        color: var(--texto);
+        font-size: 1.8rem;
     }
 
-    /* Área de diferencial */
-    .diferencial-card h2{
-        font-size: 2.2rem;
+    .passo-conteudo p {
+        color: var(--texto);
+        font-size: 1.6rem;
+        font-weight: 500;
+        margin-top: .5rem;
     }
 
-    .diferencial-card p{
-        font-size: 1.5rem;
-        font-weight: 300;
+    /* FOOTER */
+    .footer {
+        padding: 45px 40px 0;
     }
 
-    .img-diferencial img{
-        width: 100%;
-        margin: 0 auto;
-        display: block;
+    .footer-container {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        column-gap: 50px;
+        row-gap: 25px;
+        align-items: start;
     }
 
-    .botao-diferencial{
-        height: 50px;
-        width: 60%;
+    /* IDENTIDADE */
+    .footer-identidade {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .footer-logo {
+        width: 170px;
+    }
+
+    .footer-identidade p {
+        max-width: 420px;
+    }
+
+    /* NAVEGAÇÃO */
+    .footer-nav {
+        grid-column: 2;
+        grid-row: 1;
+        border-left: 2px solid var(--span);
+        padding-left: 30px;
+    }
+
+    .footer-nav h2 {
+        margin-bottom: 35px;
         font-size: 2rem;
-        padding: 2rem;
-        text-align: center;
-        font-weight: bold;
-        border-radius: 10px;
-        cursor: pointer;
     }
 
-    .botao-diferencial:focus-visible{
-        outline:3px solid #fff;
-        outline-offset:6px;
-        border-radius:16px;
+    .footer-nav ul {
+        gap: 15px;
     }
 
-    /* footer */
-  .footer-logo img {
-        width: 30%;
-        height: auto;
-        display: block;
-        margin: 0 auto -50px;
-    }
-
-    .footer-nav ul{
-        display: flex;
-        gap: 30px;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .footer-nav li{
-        text-decoration: underline;
-    }
-
-    .footer-nav h3{
+    .footer-nav a{
         font-size: 1.5rem;
-        text-align: center;
-        margin: 20px auto;
     }
 
-    .footer-descricao {
-        margin: 30px auto;
-        max-width: 60%;
-        
+    /* MENSAGEM */
+    .footer-mensagem {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        margin-top: 5px;
     }
 
-    .footer-descricao p {
+    .footer-mensagem h2{
+        font-size: 2rem;
+    }
+
+    .footer-mensagem p{
+        font-size: 1.5rem;
+    }
+
+    .footer-identidade p{
+        font-size: 1.5rem;
+    }
+
+    /* COPYRIGHT */
+    .footer-bottom {
+        margin-top: 25px;
+        padding: 20px 0;
+    }
+
+    .footer-bottom p{
         font-size: 1.1rem;
-        line-height: 1.5;
-        text-align: center;
-        margin: 0 auto;
     }
+
+    .footer-bottom span{
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+    }
+
 }
 
 /* DESKTOP */
@@ -1000,7 +970,7 @@ h1 span{
     }
 
     .logo img {
-        width: 12%;
+        width: 11%;
     }
 
     .menu-toggle {
@@ -1009,10 +979,10 @@ h1 span{
 
     .nav-list {
         position: fixed;
-        top: -10px;
+        top: -11px;
         right: 20px;
         width: auto;
-        height: auto;
+        height: 60px;
         padding: 0;
         display: flex;
         align-items: center;
@@ -1020,6 +990,11 @@ h1 span{
         background-color: transparent;
         transform: none;
         box-shadow: none;
+    }
+
+    .navbar{
+        height: 110px;
+        margin-top: -1rem;
     }
 
     .nav-list li {
@@ -1035,55 +1010,78 @@ h1 span{
         font-size: 1.3rem;
     }
 
-    main {
-        padding-top: 8.5rem;
+    .nav-list a:hover{
+        text-decoration: underline;
+    }
+
+    .span{
+        display: none;
     }
 
     .secao-principal {
-        padding: 0 40px;
+        width: 100%;
+        min-height: 30rem;
+        margin: 0;
         display: flex;
         align-items: center;
-        justify-content: space-between;
-        width: 90%;
-        margin: 5rem auto;
-    }
-
-    .principal{
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
+        justify-content: center;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
     }
 
     .secao-principal h1 {
-        font-size: 2.5rem;
-        text-align: left;
-        margin-top: -10rem;
-
-    }
-
-    .img-decorativa img{
-        width: 100%;
-        margin-top: -10rem;
-        display: block;
-    }
-
-    .botao-comecar{
-        margin: 0 auto;
-        height: 60px;
-        width: 60%;
-        font-size: 1.5rem;
+        font-size: 3rem;
+        margin: 0 auto 20px;
     }
 
     .secao-principal p {
-        font-size: 1.8rem;
-        text-align: left;
+        font-size: 1.5rem;
+        max-width: 80%;
+        text-align: center;
+        margin: 0 auto 50px;
+    }
+
+    .botao-principal{
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+        width: 85%;
+        margin-bottom: 3rem;
+    }
+
+    .botao-explorar,
+    .botao-youtube {
+        flex: 1;
+        min-width: 0;
+        white-space: nowrap;
+        font-weight: 1000;
+        font-size: 1.3rem;
+    }
+
+     .botao-youtube {
+        margin-bottom: 0;
+    }
+
+    .botao-youtube:hover{
+        background-color: var(--background);
+        color: var(--span);
+        text-decoration: underline;
+    }
+
+    .botao-explorar:hover{
+        text-decoration: underline;
+    }
+
+    .acessibilidade{
+        padding: 3rem 1.5rem;
     }
 
     .acessibilidade h2{
         font-size: 3rem;
+        text-align: center;
         margin-bottom: 3rem;
-        color: var(--botoes);
-        margin-top: 3rem;
+        color: var(--texto);
     }
 
     .acessibilidade p{
@@ -1095,202 +1093,248 @@ h1 span{
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 2rem;
-        max-width: 80%;
+        width: 60%;
         margin: 0 auto;
-    }
-    
-
-    .acessibilidade-item{
-        display: flex;
-        gap: 1.5rem;
-    }
-
-    .acessibilidade-icone{
-        width: 70px;
-        height: 70px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-    .acessibilidade-icone i{
-        font-size: 2rem;
-        color: #4920B4;
-        font-weight: bold;
-        margin-top: -35px;
-        margin-right: 10px;
     }
 
     .acessibilidade-conteudo h3{
-        font-size: 1.5rem;
+        font-size: 2rem;
         margin-bottom: 2rem;
-        color: var(--botoes);
+        color: var(--span);
+        text-align: center;
     }
 
-    .tag{
-        font-size: 1.4rem;
-        font-weight: 700;
+    .acessibilidade-conteudo p{
+        font-size: 1.8rem;
+        line-height: 1.2;
+        font-weight: 500;
+        text-align: center;
+    }
+
+    /* YOUTUBE */
+    .youtube-card{
+        width: 80%;
+        padding: 25px 20px;
+    }
+
+    /* INDICADOR AZUL LATERAL */
+    .youtube-indicator{
+        width: 6px;
+        background-color: var(--span);
         border-radius: 10px;
-        margin-left: 40%;
     }
 
+    /* ETIQUETA */
+    .youtube-label{
+        color: var(--span);
+        font-size: 1rem;
+    }
+
+    /* TÍTULO */
+    .youtube-content h2{
+        color: var(--texto);
+        font-weight: 800;
+        margin: 8px 0;
+        font-size: 2rem;
+    }
+
+    .youtube-content p{
+        color: var(--texto);
+        font-size: 1.3rem;
+        font-weight: 600;
+    }
+
+    .youtube-button{
+        font-size: 1.4rem;
+        width: 50%;
+    }
+
+    .youtube-caption{
+        font-size: 1.4rem;
+        font-weight: 1000;
+    }
+
+    /* RECURSO */
     .recursos h2{
         font-size: 2.5rem;
+        margin: 0 auto 2rem;
+        width: 50%;
+    }
+
+    .recursos p{
+        font-size: 2rem;
         text-align: center;
-        max-width: 80%;
-        margin: 0 auto;
-        color: var(--botoes);
+        width: 60%;
+        margin: 0 auto 3rem;
     }
 
-    .recursos-lista{
+    /* CONTAINER DOS CARDS */
+    .recursos-container{
+        width: 100%;
+        margin: 2rem auto 3rem;
+        gap: 3rem;
         display: flex;
-        flex-direction: column;
+    }
+
+    .recurso-card{
+        display: flex;
+        align-items: center;
         gap: 2rem;
-        max-width: 50%;
-        margin: 5rem auto 50px;
-    }
-
-    .recursos-lista a:hover{
-        background-color: var(--roxo-destaque);
-    }
-
-    .recurso-icone i{
-        font-size: 3rem;
-        color: var(--botoes);
-        font-weight: bold;
-    }
-
-    .recurso-conteudo h3{
-        margin-bottom: .45rem;
-        font-size: 1.8rem;
+        text-decoration: none;
         color: #000;
+        cursor: pointer;
+        box-shadow: 0 0 10px -6px black;
     }
 
-    .recurso-conteudo p{
+    .recurso-card h3{
+        font-size: 2rem;
+        color: #000;
+        margin-bottom: -1rem;
+    }
+
+    .recurso-card p{
         font-size: 1.5rem;
         line-height: 1.5;
-    }
-
-    .seta{
-        color: var(--botoes);
-        font-size: 1.8rem;
-    }
-
-    .recurso-card:focus-visible{
-        outline:3px solid #5B2EFF;
-        outline-offset:6px;
-        border-radius:16px;
-    }
-
-    /* Passo a Passo */
-    .passos{
-        padding: 3rem 1rem;
-    }
-
-    .passos h2{
-        font-size: 3rem;
-        text-align: center;
-        max-width: 80%;
-        margin: 10px auto;
-    }
-
-    .passos-lista{
-        max-width: 70%;
-        margin: 0 auto;
-    }
-
-    .passo{
-        border-bottom: 2px dotted var(--botoes);
-    }
-
-    .numero{
-        font-size: 1.8rem;
-    }
-
-    .passo-conteudo{
-        padding-top: .5rem;
-    }
-
-    .passo-conteudo h3{
-        margin: 1rem 0 .5rem;
-        font-size: 1.8rem;
-    }
-
-    .passo-conteudo p{
-        font-size: 1.3rem;
-        line-height: 1.1;
-        color: #000;
-    }
-
-    /* Área de diferencial */
-    .diferencial-card{
-        max-width: 50%;
-    }
-
-    .diferencial-card h2{
-        font-size: 2.5rem;
-    }
-
-    .diferencial-card p{
-        font-size: 1.8rem;
-        font-weight: 300;
-    }
-
-    .img-diferencial img{
-        width: 50%;
-        margin: 0 auto;
-        display: block;
-    }
-
-    .botao-diferencial{
-        height: 50px;
         width: 100%;
-        font-size: 1.8rem;
-
+        margin-bottom: -1rem ;
+    
     }
-
-    .botao-diferencial:focus-visible{
-        outline:3px solid #fff;
-        outline-offset:6px;
-        border-radius:16px;
-    }
-
-    /* footer */
-    .footer-logo img {
-        width: 20%;
-        height: auto;
-        display: block;
-        margin: 0 auto -50px;
-    }
-
-    .footer-nav ul{
+    /* LINK */
+    .recurso-link{
         display: flex;
-        gap: 30px;
-        justify-content: center;
         align-items: center;
+        gap: 10px;
+        color: var(--span);
+        font-weight: 1000;
+        font-size: 1.3rem;
     }
 
-    .footer-nav li{
+    .recurso-link:hover{
         text-decoration: underline;
     }
 
-    .footer-nav h3{
-        font-size: 1.5rem;
-        text-align: center;
-        margin: 20px auto;
+    .recurso-card:focus-visible{
+        outline:3px solid var(--span);
+        outline-offset:6px;
+        border-radius:16px;
     }
 
-    .footer-descricao {
-        margin: 30px auto;
-        max-width: 60%;
-        
+    /* CARD DOS PASSOS */
+    .passos-card {
+        width: 80%;
+        margin: 0 auto 3rem;
     }
 
-    .footer-descricao p {
-        font-size: 1.5rem;
-        line-height: 1.5;
+    /* TÍTULO */
+    .passos-card h2 {
+        color: var(--texto);
+        font-size: 2rem;
         text-align: center;
-        margin: 0 auto;
+    }
+
+    .passos-card h2 span {
+        color: var(--span);
+    }
+
+    /* NUMERAÇÃO */
+    .passo-numero {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+
+    .passo-conteudo h3 {
+        color: var(--texto);
+        font-size: 1.5rem;
+    }
+
+    .passo-conteudo p {
+        color: var(--texto);
+        font-size: 1.3rem;
+        font-weight: 500;
+        margin-top: .5rem;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 45px 40px 0;
+    }
+
+    .footer-container {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        column-gap: 50px;
+        row-gap: 25px;
+        align-items: start;
+    }
+
+    /* IDENTIDADE */
+    .footer-identidade {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .footer-logo {
+        width: 170px;
+    }
+
+    .footer-identidade p {
+        max-width: 420px;
+    }
+
+    /* NAVEGAÇÃO */
+    .footer-nav {
+        grid-column: 2;
+        grid-row: 1;
+        border-left: 2px solid var(--span);
+        padding-left: 30px;
+    }
+
+    .footer-nav h2 {
+        margin-bottom: 35px;
+        font-size: 2rem;
+    }
+
+    .footer-nav ul {
+        gap: 15px;
+    }
+
+    .footer-nav a{
+        font-size: 1.5rem;
+    }
+
+    /* MENSAGEM */
+    .footer-mensagem {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        margin-top: 5px;
+    }
+
+    .footer-mensagem h2{
+        font-size: 2rem;
+    }
+
+    .footer-mensagem p{
+        font-size: 1.5rem;
+    }
+
+    .footer-identidade p{
+        font-size: 1.5rem;
+    }
+
+    /* COPYRIGHT */
+    .footer-bottom {
+        margin-top: 25px;
+        padding: 20px 0;
+    }
+
+    .footer-bottom p{
+        font-size: 1.1rem;
+    }
+
+    .footer-bottom span{
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
     }
 
 }
@@ -1301,9 +1345,10 @@ h1 span{
         scroll-behavior: auto;
     }
 
-    *, *::before, *::after {
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        scroll-behavior: auto !important;
     }
 }

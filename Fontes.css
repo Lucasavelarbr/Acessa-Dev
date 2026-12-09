@@ -152,24 +152,23 @@ body {
     font-size: 1.6rem;
     line-height: 1.3;
     margin-top: 7rem;
-    margin-bottom: 1.5rem;
+    font-weight: 900;
+    text-align: center;
 }
 
 h1 span {
-    color: var(--botoes);
+    color: var(--span);
 }
 
- p {
+ .guideline-content p {
     color: var(--texto);
-    font-size: 1.05rem;
+    font-size: 1.5rem;
     line-height: 1.5;
-    margin-bottom: -1rem;
+    font-weight: 500;
 }
 
 
-/* =========================================
-   FERRAMENTA
-========================================= */
+/* FERRAMENTA */
 
 .font-tool {
     padding: 20px;
@@ -183,14 +182,11 @@ h1 span {
     gap: 20px;
 }
 
-/* =========================================
-   CONTROLES
-========================================= */
+/* CONTROLES */
 
 .font-controls {
     padding: 25px;
-    background-color: var(--branco);
-    border: 1px solid var(--borda);
+    background: linear-gradient(90deg,#f3f6fb, #b3d7fa);
     border-radius: 18px;
     box-shadow: 0 0 20px -12px var(--texto);
 }
@@ -198,7 +194,8 @@ h1 span {
 .font-controls h2 {
     font-size: 1.3rem;
     margin-bottom: 25px;
-    color: var(--botoes);
+    font-weight: 800;
+    color: var(--span);
 }
 
 .form-group {
@@ -209,7 +206,7 @@ h1 span {
     display: block;
     margin-bottom: 1rem;
     font-size: 1.1rem;
-    font-weight: 700;
+    font-weight: bold;
 }
 
 .input-unit {
@@ -237,7 +234,7 @@ h1 span {
 
 .input-unit span {
     font-weight: 700;
-    color: var(--botoes);
+    color: var(--span);
     font-size: 1.5rem;
     margin-left: 1rem;
 }
@@ -251,16 +248,14 @@ h1 span {
     font-weight: bold;
 }
 
-/* =========================================
-   BOTÃO
-========================================= */
+/* BOTÃO */
 
 .btn-testar {
     width: 80%;
     min-height: 50px;
     border: none;
     border-radius: 10px;
-    background-color: var(--botoes);
+    background-color: var(--span);
     color: var(--background);
     font-family: inherit;
     font-size: 1.5rem;
@@ -282,7 +277,7 @@ h1 span {
 ========================================= */
 .font-result {
     padding: 25px;
-    background: linear-gradient(180deg, #ffffff 0%, #c5c5c5 100%);
+    background: linear-gradient(180deg,#f3f6fb, #b3d7fa);
     border-radius: 18px;
     box-shadow: 0 0 20px -13px var(--texto);
 }
@@ -373,11 +368,11 @@ h1 span {
 
 .preview-header h2 {
     font-size: 1.4rem;
-    color: var(--botoes);
+    color: var(--span);
 }
 
 .preview-header span {
-    color: var(--botoes);
+    color: var(--span);
     font-weight: 700;
     font-size: 1.5rem;
 }
@@ -410,23 +405,8 @@ h1 span {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    background-color: var(--roxo-suave);
     border-radius: 18px;
     margin-top: -2rem;
-}
-
-.guideline-icon {
-    width: 100px;
-    height: 100px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-radius: 50%;
-    background-color: var(--background);
-    color: var(--botoes);
-    font-family: "Nunito", sans-serif;
-    font-size: 1.5rem;
-    font-weight: 800;
 }
 
 .guideline-content h2 {
@@ -577,7 +557,7 @@ h1 span {
         transition: none !important;
     }
 
-}
+}  
 
 /* TABLET */
 @media (min-width: 37.5rem){
