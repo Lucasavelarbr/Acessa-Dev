@@ -68,7 +68,7 @@
 
             <div class="botao-principal">
                 <a href="./Guias.html" class="botao-explorar">
-                    Eplorar guias
+                    Explorar guias
                 </a>
 
                 <a href="https://www.youtube.com/@dev.sem.barreiras" class="botao-youtube">
@@ -155,8 +155,32 @@
         </div>
     </section>
 
+    <section>
+                    <!-- TRANSIÇÃO ONDA -->
+<div class="onda-transicao" aria-hidden="true">
+    <svg viewBox="0 0 1440 120"
+         preserveAspectRatio="none">
+        <defs>
+            <linearGradient id="onda-azul"
+                x1="0" y1="0"
+                x2="0" y2="1">
 
-<section class="recursos" aria-labelledby="titulo-recursos">
+                <stop offset="0%" stop-color="#dce8ff"/>
+                <stop offset="100%" stop-color="#ffffff"/>
+
+            </linearGradient>
+        </defs>
+
+        <path
+            d="M0,20
+               C250,0 350,110 720,90
+               C1050,70 1200,0 1440,20
+               L1440,120
+               L0,120 Z"
+            fill="url(#onda-azul)"
+        />
+    </svg>
+</div>
     <div class="recursos-header">
         <h2 id="titulo-recursos">
             Ferramentas e guias para apoiar
@@ -168,8 +192,10 @@
             em prática no desenvolvimento.
         </p>
     </div>
+    </section>
 
-    <div class="recursos-container">
+    <section class="recursos" aria-labelledby="titulo-recursos">
+        <div class="recursos-container">
         <a href="./ferramentas.html" class="recurso-card">
             <div class="recurso-topo">
                 <h3>Ferramentas</h3>

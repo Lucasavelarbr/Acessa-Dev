@@ -28,7 +28,6 @@ menuToggle.addEventListener('click', (e) =>{
 })
 
 // fechar com o Esc
-
 document.addEventListener('keydown', (e) =>{
     if (e.key === "Escape"){
         closeMenu()
@@ -48,7 +47,6 @@ document.addEventListener ("click", (e) =>{
 
 
 /* FERRAMENTA DE CONTRASTE DE CORES*/ 
-
 // EVENTOS
 const textColor = document.querySelector("#text-color");
 const textHex = document.querySelector("#text-hex");

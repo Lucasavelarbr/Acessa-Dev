@@ -1,34 +1,22 @@
 document.addEventListener("DOMContentLoaded", function () {
-
     const inputFontSize = document.getElementById("font-size");
     const inputLineHeight = document.getElementById("line-height");
     const botaoTestar = document.querySelector(".btn-testar");
-
     const resultadoNumero = document.querySelector(".result-number strong");
     const resultadoStatus = document.querySelector(".result-status");
     const resultadoDescricao = document.querySelector(".result-description");
-
     const previewCabecalho = document.querySelector(".preview-header span");
     const previewParagrafos = document.querySelectorAll(".preview-content p");
 
-
-    // =========================================
     // TESTAR TAMANHO DA FONTE
-    // =========================================
-
     function testarTamanho() {
-
         let tamanhoFonte = inputFontSize.value.replace(",", ".");
         let alturaLinha = inputLineHeight.value.replace(",", ".");
 
         tamanhoFonte = parseFloat(tamanhoFonte);
         alturaLinha = parseFloat(alturaLinha);
 
-
-        // =========================================
         // VALIDAÇÃO
-        // =========================================
-
         if (isNaN(tamanhoFonte)) {
             inputFontSize.focus();
             return;

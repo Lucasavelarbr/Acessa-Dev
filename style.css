@@ -238,6 +238,32 @@ h1 span{
     padding: 1rem 1.5rem;
 }
 
+  .acessibilidade::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 15%;
+        height: 65%;
+        background: #eaf0ff;
+        clip-path: polygon(0 0, 100% 0, 0 100%);
+        z-index: -1;
+        pointer-events: none;
+    }
+
+       .acessibilidade::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 15%;
+        height: 65%;
+        background: #eaf0ff;
+        clip-path: polygon(100% 0, 100% 100%, 0 100%);
+        z-index: -1;
+        pointer-events: none;
+    }
+
 .acessibilidade h2{
     font-size: 1.3rem;
     text-align: center;
@@ -289,7 +315,7 @@ h1 span{
     gap: 1rem;
     background: linear-gradient(90deg,#f3f6fb, #b3d7fa);
     border-radius: 10px;
-    margin: 2rem auto;
+    margin: 2rem auto 3rem;
     box-shadow: 0 0 20px -11px var(--texto);
 }
 
@@ -343,22 +369,41 @@ h1 span{
     margin-bottom: 20px;
 }
 
+/* ONDA */
+.onda-transicao {
+    width: 100%;
+    height: 80px;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.onda-transicao svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+
 /* RECURSOS */
 .recursos{
-    padding: 20px 20px;
+    padding: 25px;
 }
 
 .recursos-header{
-    margin: 20px;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 3.5rem 1rem 1rem;
 }
 
 .recursos-header h2{
     color: var(--texto);
-    font-size: 1.5rem;
+    font-size: 1.3rem;
     font-weight: 900;
     text-align: center;
     letter-spacing: -.5px;
     margin-bottom: 20px;
+    margin-top: -2rem;
 }
 
 .recursos-header h2 span{
@@ -655,7 +700,7 @@ h1 span{
 }
 
 /* TABLET */
-@media (min-width: 37.5rem){
+@media (min-width: 48rem){
     .logo img {
         width: 20%;
         left: 30px;
@@ -707,7 +752,36 @@ h1 span{
     }
 
     .acessibilidade{
-        padding: 3rem 1.5rem;
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+    }
+
+    /* FAIXA SUPERIOR ESQUERDA */
+    .acessibilidade::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 15%;
+        height: 65%;
+        background: #eaf0ff;
+        clip-path: polygon(0 0, 100% 0, 0 100%);
+        z-index: -1;
+        pointer-events: none;
+    }
+
+       .acessibilidade::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 15%;
+        height: 65%;
+        background: #eaf0ff;
+        clip-path: polygon(100% 0, 100% 100%, 0 100%);
+        z-index: -1;
+        pointer-events: none;
     }
 
     .acessibilidade h2{
@@ -747,6 +821,7 @@ h1 span{
         width: 80%;
         padding: 25px 20px;
     }
+
 
     /* INDICADOR AZUL LATERAL */
     .youtube-indicator{
@@ -789,6 +864,7 @@ h1 span{
         font-size: 3rem;
         margin-bottom: 2rem;
     }
+
 
     .recursos p{
         font-size: 2rem;
@@ -958,8 +1034,8 @@ h1 span{
 
 }
 
-/* DESKTOP */
-@media (min-width: 56rem) {
+/* NOTEBOOCK */
+@media (min-width: 64rem) {
 
     header {
         height: 90px;
@@ -1094,7 +1170,9 @@ h1 span{
         grid-template-columns: repeat(2, 1fr);
         gap: 2rem;
         width: 60%;
+        max-width: 52rem;
         margin: 0 auto;
+        margin-inline: auto;
     }
 
     .acessibilidade-conteudo h3{
@@ -1113,8 +1191,10 @@ h1 span{
 
     /* YOUTUBE */
     .youtube-card{
-        width: 80%;
+        width: 50%;
+        max-width: 37rem;
         padding: 25px 20px;
+        margin-inline: auto;
     }
 
     /* INDICADOR AZUL LATERAL */
@@ -1174,6 +1254,7 @@ h1 span{
         margin: 2rem auto 3rem;
         gap: 3rem;
         display: flex;
+        max-width: 87rem;
     }
 
     .recurso-card{
@@ -1338,6 +1419,326 @@ h1 span{
     }
 
 }
+
+/* DESKTOP */
+@media (min-width: 88rem){
+
+    .logo img {
+        width: 10%;
+        margin-top: -.5rem;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .navbar{
+        height: 110px;
+        margin-top: -1rem;
+    }
+
+    .nav-list li {
+        margin: 0;
+    }
+
+    .nav-list li:hover {
+        text-decoration: underline;
+    }
+
+    .nav-list a {
+        padding: 8px;
+        font-size: 2rem;
+    }
+
+    .nav-list a:hover{
+        text-decoration: underline;
+        color: var(--background);
+    }
+
+    .secao-principal h1 {
+        font-size: 4rem;
+        margin-top: 2rem;
+    }
+
+    .secao-principal p {
+        font-size: 2rem;
+        max-width: 60%;
+    }
+
+    .botao-principal{
+        width: 60%;
+    }
+
+    .botao-explorar,
+    .botao-youtube {
+        font-size: 2rem;
+    }
+
+     .botao-youtube {
+        margin-bottom: 0;
+    }
+
+    .botao-youtube:hover{
+        background-color: var(--background);
+        color: var(--span);
+        text-decoration: underline;
+    }
+
+    .botao-explorar:hover{
+        text-decoration: underline;
+    }
+
+    .acessibilidade{
+        padding: 3rem 1.5rem;
+    }
+
+    .acessibilidade h2{
+        font-size: 3.5rem;
+        text-align: center;
+        margin-bottom: 3rem;
+        color: var(--texto);
+    }
+
+    .acessibilidade p{
+        font-size: 1.5rem;
+        line-height: 1.5;
+    }
+
+    .container-acessibilidade{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        width: 60%;
+        max-width: 52rem;
+        margin: 0 auto;
+        margin-inline: auto;
+    }
+
+    .acessibilidade-conteudo h3{
+        font-size: 2.5rem;
+
+    }
+
+    .acessibilidade-conteudo p{
+        font-size: 2rem;
+    }
+
+    /* YOUTUBE */
+    .youtube-card{
+        width: 70%;
+        max-width: 60rem;
+    }
+
+    /* ETIQUETA */
+    .youtube-label{
+        font-size: 1.4rem;
+    }
+
+    /* TÍTULO */
+    .youtube-content h2{
+        font-size: 2.8rem;
+    }
+
+    .youtube-content p{
+        color: var(--texto);
+        font-size: 2rem;
+    }
+
+    .youtube-button{
+        font-size: 2.5rem;
+        width: 70%;
+    }
+
+    .youtube-caption{
+        font-size: 1.4rem;
+        font-weight: 1000;
+    }
+
+    /* RECURSO */
+    .recursos h2{
+        font-size: 2.5rem;
+        margin: 0 auto 2rem;
+        width: 50%;
+    }
+
+    .recursos p{
+        font-size: 2rem;
+        text-align: center;
+        width: 60%;
+        margin: 0 auto 3rem;
+    }
+
+    /* CONTAINER DOS CARDS */
+    .recursos-container{
+        width: 100%;
+        margin: 2rem auto 3rem;
+        gap: 3rem;
+        display: flex;
+        max-width: 87rem;
+    }
+
+    .recurso-card{
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        text-decoration: none;
+        color: #000;
+        cursor: pointer;
+        box-shadow: 0 0 10px -6px black;
+    }
+
+    .recurso-card h3{
+        font-size: 2rem;
+        color: #000;
+        margin-bottom: -1rem;
+    }
+
+    .recurso-card p{
+        font-size: 1.5rem;
+        line-height: 1.5;
+        width: 100%;
+        margin-bottom: -1rem ;
+    
+    }
+    /* LINK */
+    .recurso-link{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--span);
+        font-weight: 1000;
+        font-size: 1.3rem;
+    }
+
+    .recurso-link:hover{
+        text-decoration: underline;
+    }
+
+    .recurso-card:focus-visible{
+        outline:3px solid var(--span);
+        outline-offset:6px;
+        border-radius:16px;
+    }
+
+    /* CARD DOS PASSOS */
+    .passos-card {
+        width: 80%;
+        margin: 0 auto 3rem;
+    }
+
+    /* TÍTULO */
+    .passos-card h2 {
+        color: var(--texto);
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .passos-card h2 span {
+        color: var(--span);
+    }
+
+    /* NUMERAÇÃO */
+    .passo-numero {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+
+    .passo-conteudo h3 {
+        color: var(--texto);
+        font-size: 1.5rem;
+    }
+
+    .passo-conteudo p {
+        color: var(--texto);
+        font-size: 1.3rem;
+        font-weight: 500;
+        margin-top: .5rem;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 45px 40px 0;
+    }
+
+    .footer-container {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        column-gap: 50px;
+        row-gap: 25px;
+        align-items: start;
+    }
+
+    /* IDENTIDADE */
+    .footer-identidade {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .footer-logo {
+        width: 170px;
+    }
+
+    .footer-identidade p {
+        max-width: 420px;
+    }
+
+    /* NAVEGAÇÃO */
+    .footer-nav {
+        grid-column: 2;
+        grid-row: 1;
+        border-left: 2px solid var(--span);
+        padding-left: 30px;
+    }
+
+    .footer-nav h2 {
+        margin-bottom: 35px;
+        font-size: 2rem;
+    }
+
+    .footer-nav ul {
+        gap: 15px;
+    }
+
+    .footer-nav a{
+        font-size: 1.5rem;
+    }
+
+    /* MENSAGEM */
+    .footer-mensagem {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        margin-top: 5px;
+    }
+
+    .footer-mensagem h2{
+        font-size: 2rem;
+    }
+
+    .footer-mensagem p{
+        font-size: 1.5rem;
+    }
+
+    .footer-identidade p{
+        font-size: 1.5rem;
+    }
+
+    /* COPYRIGHT */
+    .footer-bottom {
+        margin-top: 25px;
+        padding: 20px 0;
+    }
+
+    .footer-bottom p{
+        font-size: 1.1rem;
+    }
+
+    .footer-bottom span{
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+    }
+}
+
 
 /* REDUÇÃO DE MOVIMENTO */
 @media (prefers-reduced-motion: reduce) {

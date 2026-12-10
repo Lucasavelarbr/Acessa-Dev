@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 260" width="1440" height="260" role="img" aria-label="Onda suave em azul-claro">
+  <defs>
+    <linearGradient id="onda" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCE8FF" stop-opacity="0.98"/>
+      <stop offset="58%" stop-color="#EAF2FF" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 38 C190 -2 330 56 500 112 C650 162 760 190 900 166 C1085 135 1220 18 1440 34 L1440 260 L0 260 Z" fill="url(#onda)"/>
+</svg>
