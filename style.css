@@ -265,7 +265,7 @@ h1 span{
     }
 
 .acessibilidade h2{
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     text-align: center;
     margin-bottom: 2rem;
     color: var(--menu);
@@ -315,7 +315,7 @@ h1 span{
     gap: 1rem;
     background: linear-gradient(90deg,#f3f6fb, #b3d7fa);
     border-radius: 10px;
-    margin: 2rem auto 3rem;
+    margin: 2rem auto 2rem;
     box-shadow: 0 0 20px -11px var(--texto);
 }
 
@@ -383,7 +383,6 @@ h1 span{
     height: 100%;
 }
 
-
 /* RECURSOS */
 .recursos{
     padding: 25px;
@@ -398,12 +397,12 @@ h1 span{
 
 .recursos-header h2{
     color: var(--texto);
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     font-weight: 900;
     text-align: center;
     letter-spacing: -.5px;
     margin-bottom: 20px;
-    margin-top: -2rem;
+    margin-top: -4rem;
 }
 
 .recursos-header h2 span{
@@ -411,7 +410,7 @@ h1 span{
 }
 
 .recursos-header p{
-    font-size: 1rem;
+    font-size: 1.2rem;
     font-weight: 500;
     line-height: 1.5;
     text-align: center;
@@ -421,7 +420,7 @@ h1 span{
 .recursos-container{
     display: grid;
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 40px;
 }
 
 .recurso-card{
@@ -588,7 +587,7 @@ h1 span{
 .footer-identidade p {
     max-width: 420px;
     color: #C4D5EA;
-    font-size: 1rem;
+    font-size: 1.2rem;
     line-height: 1.6;
 }
 
@@ -596,7 +595,7 @@ h1 span{
 .footer-nav h2 {
     color: #FFFFFF;
     font-family: 'Nunito Sans', sans-serif;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
     font-weight: 900;
     margin-bottom: 18px;
 }
@@ -611,14 +610,10 @@ h1 span{
 .footer-nav a {
     display: inline-block;
     color: #D6E5F8;
-    font-size: 1rem;
+    font-size: 1.2rem;
     font-weight: 600;
     text-decoration: none;
     transition: color .3s ease;
-}
-
-.footer-nav a:hover {
-    color: #00B6F0;
 }
 
 .footer-nav a:focus-visible {
@@ -629,22 +624,21 @@ h1 span{
 
 /* MENSAGEM */
 .footer-mensagem {
-    border-left: 3px solid #007BFF;
+    border-left: 3px solid var(--span);
     padding-left: 15px;
 }
 
 .footer-mensagem h2 {
     color: #FFFFFF;
     font-family: 'Nunito Sans', sans-serif;
-    font-size: 1.15rem;
+    font-size: 1.3rem;
     font-weight: 900;
-
     margin-bottom: 7px;
 }
 
 .footer-mensagem p {
     color: #AFC5E2;
-    font-size: .95rem;
+    font-size: 1.2rem;
     line-height: 1.5;
 }
 
@@ -663,26 +657,14 @@ h1 span{
 
 .footer-bottom p {
     color: #D6E5F8;
-    font-size: .85rem;
+    font-size: 1rem;
     line-height: 1.5;
 }
 
 .footer-bottom span {
     color: #00B6F0;
-    font-size: .8rem;
+    font-size: 1rem;
     font-weight: 700;
-}
-
-@keyframes aparecer {
-    from {
-        opacity: 0;
-        transform: translateY(50px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
 }
 
 .secao-principal {
@@ -697,6 +679,18 @@ h1 span{
     animation: aparecer linear both;
     animation-timeline: view();
     animation-range: entry 0% entry 40%;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* TABLET */
@@ -728,6 +722,14 @@ h1 span{
         max-width: 80%;
         text-align: center;
         margin: 0 auto 50px;
+    }
+
+    .secao-principal::before{
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: rgba(0, 0, 0, 0.50);
+        z-index: -1;
     }
 
     .botao-principal{
@@ -860,16 +862,17 @@ h1 span{
     }
 
     /* RECURSO */
-    .recursos h2{
-        font-size: 3rem;
-        margin-bottom: 2rem;
+    .recursos-header h2{
+        font-size: 2.5rem;
+        margin: -2rem auto 2rem;
+        max-width: 80%;
     }
 
-
-    .recursos p{
+    .recursos-header p{
         font-size: 2rem;
         text-align: center;
-        margin-bottom: 3rem;
+        margin: 0 auto 2rem;
+        max-width: 80%;
     }
 
     /* CONTAINER DOS CARDS */
@@ -890,13 +893,16 @@ h1 span{
     }
 
     .recurso-card h3{
-        font-size: 2.5rem;
+        font-size: 2.2rem;
         color: #000;
     }
 
     .recurso-card p{
-        font-size: 2rem;
+        font-size: 1.8rem;
         line-height: 1.5;
+        margin: 0 auto;
+        text-align: center;
+        max-width: 80%;
     }
 
     /* LINK */
@@ -906,7 +912,7 @@ h1 span{
         gap: 10px;
         color: var(--span);
         font-weight: 1000;
-        font-size: 2rem;
+        font-size: 1.5rem;
     }
 
     .recurso-card:focus-visible{
@@ -1531,17 +1537,17 @@ h1 span{
 
     /* ETIQUETA */
     .youtube-label{
-        font-size: 1.4rem;
+        font-size: 1.2rem;
     }
 
     /* TÍTULO */
     .youtube-content h2{
-        font-size: 2.8rem;
+        font-size: 2.2rem;
     }
 
     .youtube-content p{
         color: var(--texto);
-        font-size: 2rem;
+        font-size: 1.8rem;
     }
 
     .youtube-button{
@@ -1555,14 +1561,14 @@ h1 span{
     }
 
     /* RECURSO */
-    .recursos h2{
-        font-size: 2.5rem;
+    .recursos-header h2{
+        font-size: 3.5rem;
         margin: 0 auto 2rem;
         width: 50%;
     }
 
-    .recursos p{
-        font-size: 2rem;
+    .recursos-header p{
+        font-size: 2.2rem;
         text-align: center;
         width: 60%;
         margin: 0 auto 3rem;
@@ -1588,13 +1594,13 @@ h1 span{
     }
 
     .recurso-card h3{
-        font-size: 2rem;
+        font-size: 2.2rem;
         color: #000;
         margin-bottom: -1rem;
     }
 
     .recurso-card p{
-        font-size: 1.5rem;
+        font-size: 2rem;
         line-height: 1.5;
         width: 100%;
         margin-bottom: -1rem ;
@@ -1607,7 +1613,239 @@ h1 span{
         gap: 10px;
         color: var(--span);
         font-weight: 1000;
-        font-size: 1.3rem;
+        font-size: 1.5rem;
+    }
+
+    .recurso-link:hover{
+        text-decoration: underline;
+    }
+
+    .recurso-card:focus-visible{
+        outline:3px solid var(--span);
+        outline-offset:6px;
+        border-radius:16px;
+    }
+
+    /* CARD DOS PASSOS */
+    .passos-card {
+        width: 90%;
+        margin: 0 auto 3rem;
+    }
+
+    /* TÍTULO */
+    .passos-card h2 {
+        color: var(--texto);
+        font-size: 3rem;
+        text-align: center;
+    }
+
+    .passos-card h2 span {
+        color: var(--span);
+    }
+
+    /* NUMERAÇÃO */
+    .passo-numero {
+        width: 80px;
+        height: 80px;
+        font-size: 2rem;
+    }
+
+    .passo-conteudo h3 {
+        color: var(--texto);
+        font-size: 2rem;
+        margin-left: 2rem;
+    }
+
+    .passo-conteudo p {
+        color: var(--texto);
+        font-size: 1.8rem;
+        font-weight: 500;
+        margin-top: .5rem;
+        margin-left: 2rem;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 45px 40px 0;
+    }
+
+    .footer-container {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        column-gap: 31.5rem;
+        row-gap: 30px;
+        align-items: start;
+    }
+
+    /* IDENTIDADE */
+    .footer-identidade {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .footer-logo {
+        width: 170px;
+    }
+
+    /* NAVEGAÇÃO */
+    .footer-nav {
+        grid-column: 2;
+        grid-row: 1;
+        border-left: 2px solid var(--span);
+        padding-left: 30px;
+    }
+
+    .footer-nav h2 {
+        margin-bottom: 15px;
+        font-size: 2.5rem;
+    }
+
+    .footer-nav ul {
+        gap: 10px;
+    }
+
+    .footer-nav a{
+        font-size: 1.8rem;
+    }
+
+    .footer-nav a:hover{
+        color: var(--span);
+        text-decoration: underline;
+    }
+
+    /* MENSAGEM */
+    .footer-mensagem {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        margin-top: 5px;
+    }
+
+    .footer-mensagem h2{
+        font-size: 2rem;
+    }
+
+    .footer-mensagem p{
+        font-size: 1.8rem;
+    }
+
+    .footer-identidade p{
+        font-size: 1.6rem;
+    }
+
+    /* COPYRIGHT */
+    .footer-bottom {
+        margin-top: 25px;
+        padding: 20px 0;
+    }
+
+    .footer-bottom p{
+        font-size: 1.6rem;
+    }
+
+    .footer-bottom span{
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+}
+
+/* MONITOR GRANDE */
+@media (min-width: 108rem){
+    
+    .acessibilidade-conteudo h3{
+        font-size: 2.5rem;
+
+    }
+
+    .acessibilidade-conteudo p{
+        font-size: 2.2rem;
+    }
+
+    /* YOUTUBE */
+    .youtube-card{
+        width: 70%;
+        max-width: 60rem;
+        margin: 5rem auto;
+    }
+
+    /* ETIQUETA */
+    .youtube-label{
+        font-size: 1.2rem;
+    }
+
+    /* TÍTULO */
+    .youtube-content h2{
+        font-size: 2.2rem;
+    }
+
+    .youtube-content p{
+        color: var(--texto);
+        font-size: 1.8rem;
+    }
+
+    .youtube-button{
+        font-size: 2rem;
+        width: 70%;
+    }
+
+    .youtube-caption{
+        font-size: 1.4rem;
+        font-weight: 1000;
+    }
+
+    /* RECURSO */
+    .recursos-header h2{
+        font-size: 3.5rem;
+        margin: 0 auto 2rem;
+        width: 50%;
+    }
+
+    .recursos-header p{
+        font-size: 2.5rem;
+        text-align: center;
+        width: 60%;
+        margin: 0 auto 3rem;
+    }
+
+    /* CONTAINER DOS CARDS */
+    .recursos-container{
+        width: 100%;
+        margin: 2rem auto 3rem;
+        gap: 3rem;
+        display: flex;
+        max-width: 87rem;
+    }
+
+    .recurso-card{
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        text-decoration: none;
+        color: #000;
+        cursor: pointer;
+        box-shadow: 0 0 10px -6px black;
+    }
+
+    .recurso-card h3{
+        font-size: 3rem;
+        color: #000;
+        margin-bottom: -1rem;
+    }
+
+    .recurso-card p{
+        font-size: 2.2rem;
+        line-height: 1.5;
+        width: 100%;
+        margin-bottom: 1rem ;
+    
+    }
+    /* LINK */
+    .recurso-link{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--span);
+        font-weight: 1000;
+        font-size: 2rem;
     }
 
     .recurso-link:hover{
@@ -1629,8 +1867,9 @@ h1 span{
     /* TÍTULO */
     .passos-card h2 {
         color: var(--texto);
-        font-size: 2rem;
+        font-size: 3rem;
         text-align: center;
+        margin-bottom: 2rem;
     }
 
     .passos-card h2 span {
@@ -1639,21 +1878,23 @@ h1 span{
 
     /* NUMERAÇÃO */
     .passo-numero {
-        width: 50px;
-        height: 50px;
-        font-size: 1.5rem;
+        width: 80px;
+        height: 80px;
+        font-size: 2rem;
     }
 
     .passo-conteudo h3 {
         color: var(--texto);
-        font-size: 1.5rem;
+        font-size: 2rem;
+        margin-left: 2rem;
     }
 
     .passo-conteudo p {
         color: var(--texto);
-        font-size: 1.3rem;
+        font-size: 1.8rem;
         font-weight: 500;
         margin-top: .5rem;
+        margin-left: 2rem;
     }
 
     /* FOOTER */
@@ -1664,8 +1905,8 @@ h1 span{
     .footer-container {
         display: grid;
         grid-template-columns: 1.2fr 0.8fr;
-        column-gap: 50px;
-        row-gap: 25px;
+        column-gap: 31.5rem;
+        row-gap: 30px;
         align-items: start;
     }
 
@@ -1679,10 +1920,6 @@ h1 span{
         width: 170px;
     }
 
-    .footer-identidade p {
-        max-width: 420px;
-    }
-
     /* NAVEGAÇÃO */
     .footer-nav {
         grid-column: 2;
@@ -1692,16 +1929,21 @@ h1 span{
     }
 
     .footer-nav h2 {
-        margin-bottom: 35px;
-        font-size: 2rem;
+        margin-bottom: 15px;
+        font-size: 2.5rem;
     }
 
     .footer-nav ul {
-        gap: 15px;
+        gap: 10px;
     }
 
     .footer-nav a{
-        font-size: 1.5rem;
+        font-size: 1.8rem;
+    }
+
+    .footer-nav a:hover{
+        color: var(--span);
+        text-decoration: underline;
     }
 
     /* MENSAGEM */
@@ -1716,11 +1958,11 @@ h1 span{
     }
 
     .footer-mensagem p{
-        font-size: 1.5rem;
+        font-size: 1.8rem;
     }
 
     .footer-identidade p{
-        font-size: 1.5rem;
+        font-size: 1.6rem;
     }
 
     /* COPYRIGHT */
@@ -1730,11 +1972,234 @@ h1 span{
     }
 
     .footer-bottom p{
-        font-size: 1.1rem;
+        font-size: 1.6rem;
     }
 
     .footer-bottom span{
-        font-size: 1.1rem;
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+}
+
+/* MONITOR GRANDE */
+@media (min-width: 128rem){
+
+    .youtube-card{
+        width: 50%;
+        max-width: 128rem;
+        margin: 5rem auto;
+    }
+
+    /* ETIQUETA */
+    .youtube-label{
+        font-size: 1.2rem;
+    }
+
+    /* TÍTULO */
+    .youtube-content h2{
+        font-size: 2.2rem;
+    }
+
+    .youtube-content p{
+        color: var(--texto);
+        font-size: 1.8rem;
+    }
+
+    .youtube-button{
+        font-size: 2rem;
+        width: 70%;
+    }
+
+    .youtube-caption{
+        font-size: 1.4rem;
+        font-weight: 1000;
+    }
+
+    /* RECURSO */
+    .recursos-header h2{
+        font-size: 3.5rem;
+        margin: 0 auto 2rem;
+        width: 50%;
+    }
+
+    .recursos-header p{
+        font-size: 2.5rem;
+        text-align: center;
+        width: 60%;
+        margin: 0 auto 3rem;
+    }
+
+    /* CONTAINER DOS CARDS */
+    .recursos-container{
+        width: 100%;
+        margin: 2rem auto 3rem;
+        gap: 3rem;
+        display: flex;
+        max-width: 87rem;
+    }
+
+    .recurso-card{
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        text-decoration: none;
+        color: #000;
+        cursor: pointer;
+        box-shadow: 0 0 10px -6px black;
+    }
+
+    .recurso-card h3{
+        font-size: 3rem;
+        color: #000;
+        margin-bottom: -1rem;
+    }
+
+    .recurso-card p{
+        font-size: 2.2rem;
+        line-height: 1.5;
+        width: 100%;
+        margin-bottom: 1rem ;
+    
+    }
+    /* LINK */
+    .recurso-link{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--span);
+        font-weight: 1000;
+        font-size: 2rem;
+    }
+
+    .recurso-link:hover{
+        text-decoration: underline;
+    }
+
+    .recurso-card:focus-visible{
+        outline:3px solid var(--span);
+        outline-offset:6px;
+        border-radius:16px;
+    }
+
+    /* CARD DOS PASSOS */
+    .passos-card {
+        width: 80%;
+        margin: 0 auto 3rem;
+    }
+
+    /* TÍTULO */
+    .passos-card h2 {
+        color: var(--texto);
+        font-size: 3rem;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .passos-card h2 span {
+        color: var(--span);
+    }
+
+    /* NUMERAÇÃO */
+    .passo-numero {
+        width: 80px;
+        height: 80px;
+        font-size: 2rem;
+    }
+
+    .passo-conteudo h3 {
+        color: var(--texto);
+        font-size: 2rem;
+        margin-left: 2rem;
+    }
+
+    .passo-conteudo p {
+        color: var(--texto);
+        font-size: 1.8rem;
+        font-weight: 500;
+        margin-top: .5rem;
+        margin-left: 2rem;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 45px 40px 0;
+    }
+
+    .footer-container {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        column-gap: 31.5rem;
+        row-gap: 30px;
+        align-items: start;
+    }
+
+    /* IDENTIDADE */
+    .footer-identidade {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .footer-logo {
+        width: 170px;
+    }
+
+    /* NAVEGAÇÃO */
+    .footer-nav {
+        grid-column: 2;
+        grid-row: 1;
+        border-left: 2px solid var(--span);
+        padding-left: 30px;
+    }
+
+    .footer-nav h2 {
+        margin-bottom: 15px;
+        font-size: 2.5rem;
+    }
+
+    .footer-nav ul {
+        gap: 10px;
+    }
+
+    .footer-nav a{
+        font-size: 1.8rem;
+    }
+
+    .footer-nav a:hover{
+        color: var(--span);
+        text-decoration: underline;
+    }
+
+    /* MENSAGEM */
+    .footer-mensagem {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        margin-top: 5px;
+    }
+
+    .footer-mensagem h2{
+        font-size: 2rem;
+    }
+
+    .footer-mensagem p{
+        font-size: 1.8rem;
+    }
+
+    .footer-identidade p{
+        font-size: 1.6rem;
+    }
+
+    /* COPYRIGHT */
+    .footer-bottom {
+        margin-top: 25px;
+        padding: 20px 0;
+    }
+
+    .footer-bottom p{
+        font-size: 1.6rem;
+    }
+
+    .footer-bottom span{
+        font-size: 1.5rem;
         margin-bottom: 1rem;
     }
 }
